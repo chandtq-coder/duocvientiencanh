@@ -447,3 +447,18 @@ main#app .heroTop .big,main#app .card,main#app .card *,main#app .today,main#app 
 .s .ext h3::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--gold)}
 .s .ext p{margin:0 0 6px}
 .s.warn .ext h3{color:var(--red)}
+
+/* pinyin trên chữ Hán và nút loa */
+ruby{ruby-position:over;ruby-align:center}
+ruby rt{font:500 .5em/1.2 var(--sans);letter-spacing:0;color:var(--lotus);-webkit-user-select:none;user-select:none;text-transform:none}
+.kinh .z{line-height:2.5;overflow-wrap:anywhere}
+.kinh .z{font-size:23px;line-height:2.4;letter-spacing:0}
+.kinh .z ruby{margin:0 2px}
+.kinh .z ruby rt{font-size:.55em;padding:0 3px}
+.meta dd.src{line-height:2.2}
+.meta dd.src ruby rt{font-size:.68em}
+.sayrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0;line-height:1.4}
+.say{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--gold) 60%,transparent);background:var(--glass2);color:var(--ink);font:600 13.5px/1.2 var(--sans);cursor:pointer}
+.say:hover{border-color:var(--jade2)}
+.say[aria-pressed="true"]{background:var(--jade2);border-color:var(--jade2);color:var(--bg,#fff)}
+.say-note{font-size:12.5px;color:var(--mut);flex-basis:100%}

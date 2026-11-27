@@ -109,6 +109,54 @@ function refreshGrid(){
   reveal(document.getElementById("grid"));
 }
 
+/* Pinyin trên đầu chữ Hán (data/pinyin.js) và loa đọc tiếng Trung bằng giọng có sẵn của thiết bị */
+var PY=window.PY||{kinh:{},run:{}};
+var HANRUN=/[\u3400-\u9fff\u{20000}-\u{2ffff}]+/gu;
+function rubyRun(run,toks){return Array.from(run).map(function(c,i){return toks[i]?'<ruby>'+c+'<rt>'+esc(toks[i])+'</rt></ruby>':c;}).join("");}
+function rubyKinh(h){
+  var t=(PY.kinh[h.id]||"").split(" "),i=0;
+  return esc(h.kinh).replace(HANRUN,function(run){var n=Array.from(run).length,part=t.slice(i,i+n);i+=n;return rubyRun(run,part);});
+}
+function rubySrc(s){return esc(s).replace(HANRUN,function(run){return PY.run[run]?rubyRun(run,PY.run[run].split(" ")):run;});}
+var synth=("speechSynthesis" in window&&"SpeechSynthesisUtterance" in window)?window.speechSynthesis:null;
+var saying=null,sayQueue=[];
+if(synth){synth.getVoices();}
+function sayBtn(text,label){
+  return synth&&text?'<button type="button" class="say" data-say="'+esc(text)+'" data-label="'+esc(label)+'" aria-pressed="false"><span aria-hidden="true">🔈</span> <span class="say-t">'+esc(label)+'</span></button>':"";
+}
+function paintSay(btn,on){
+  btn.setAttribute("aria-pressed",String(on));
+  btn.firstChild.textContent=on?"🔊":"🔈";
+  btn.querySelector(".say-t").textContent=on?"Đang đọc · bấm để tắt":btn.dataset.label;
+}
+function stopSay(){
+  if(saying){paintSay(saying,false);saying=null;}
+  sayQueue=[];if(synth)synth.cancel();
+}
+function zhVoice(){
+  var v=synth.getVoices(),zh=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&!/HK|yue/i.test(x.lang);});
+  return {all:v.length,voice:zh.filter(function(x){return /CN|Hans/i.test(x.lang);})[0]||zh[0]||null};
+}
+function sayNote(btn,msg){
+  var n=btn.parentNode.querySelector(".say-note");
+  if(!n){n=document.createElement("small");n.className="say-note";n.setAttribute("role","status");btn.insertAdjacentElement("afterend",n);}
+  n.textContent=msg;
+}
+function toggleSay(btn){
+  var was=saying===btn;stopSay();if(was||!synth)return;
+  var z=zhVoice(),NOVOICE="Máy chưa có giọng đọc tiếng Trung. Hãy thêm giọng Chinese trong cài đặt giọng nói của thiết bị.";
+  if(z.all&&!z.voice){sayNote(btn,NOVOICE);return;}
+  var parts=btn.dataset.say.split(/(?<=[。；])/).filter(function(p){return p.trim();});
+  saying=btn;paintSay(btn,true);
+  parts.forEach(function(p,i){
+    var u=new SpeechSynthesisUtterance(p);u.lang="zh-CN";u.rate=.8;if(z.voice)u.voice=z.voice;
+    if(i===parts.length-1)u.onend=function(){if(saying===btn){paintSay(btn,false);saying=null;}};
+    u.onerror=function(e){if(saying!==btn||e.error==="interrupted"||e.error==="canceled")return;stopSay();sayNote(btn,NOVOICE);};
+    sayQueue.push(u);synth.speak(u);
+  });
+}
+window.addEventListener("pagehide",stopSay);
+
 function sec(ic,title,txt,cls,key){return txt?'<section class="s '+(cls||"")+'"><h2><span aria-hidden="true">'+ic+'</span>'+title+'</h2><p>'+esc(txt)+'</p>'+(key?'<div class="ext" data-ext="'+key+'"></div>':"")+'</section>':"";}
 /* Phần mở rộng chi tiết: tải theo từng vị khi mở trang (data/ext/<id>.json) và gắn vào đúng mục */
 function loadExt(id){
@@ -131,6 +179,7 @@ function renderDetail(id){
    '<a class="back" href="'+BASE+'">← Danh sách</a>'+
    '<div class="hero"><span class="water han" aria-hidden="true">'+esc(h.t.charAt(0))+'</span><figure><div class="frame">'+img(h)+'</div><figcaption>'+cap+'</figcaption></figure>'+
    '<div class="names"><h1>'+esc(h.vi)+'</h1><p class="al">'+esc(h.al)+'</p>'+
+   '<div class="sayrow">'+sayBtn(h.s,"Đọc tên vị")+'</div>'+
    '<dl class="four"><div><dt>Phồn thể 繁體</dt><dd class="han">'+esc(h.t)+'</dd></div>'+
    '<div><dt>Giản thể 简体</dt><dd class="han">'+esc(h.s)+'</dd></div>'+
    '<div class="py"><dt>Pinyin 拼音</dt><dd>'+esc(h.py)+'</dd></div>'+
@@ -148,9 +197,9 @@ function renderDetail(id){
    '<div><dt>Tính (性)</dt><dd>'+esc(h.tinh)+'</dd></div>'+
    '<div><dt>Vị (味)</dt><dd>'+esc(h.vj)+'</dd></div>'+
    '<div><dt>Quy kinh (歸經)</dt><dd>'+esc(h.qk)+'</dd></div>'+
-   '<div><dt>Nguồn cổ</dt><dd>'+esc(h.src)+'</dd></div>'+
+   '<div><dt>Nguồn cổ</dt><dd class="src">'+rubySrc(h.src)+((h.src||"").match(HANRUN)?'<div class="sayrow">'+sayBtn(h.src.match(HANRUN).join("，"),"Đọc tên sách")+'</div>':'')+'</dd></div>'+
    '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>'+
-   (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><p class="z">'+esc(h.kinh)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
+   (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><div class="sayrow">'+sayBtn(h.kinh,"Đọc cổ thư")+'</div><p class="z" lang="zh-Hant">'+rubyKinh(h)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
    sec("科","Công dụng theo khoa học hiện đại",h.sci,"","sci")+
    sec("民","Công dụng dân gian &amp; y học cổ truyền".replace("&amp;","&"),h.folk,"","folk")+
@@ -195,6 +244,7 @@ function pathKey(){
   return k;
 }
 function route(){
+  stopSay();
   var k=pathKey();
   document.querySelectorAll("[data-nav]").forEach(function(a){a.classList.toggle("on",(a.dataset.nav==="about")===(k==="gioi-thieu"));});
   if(byId[k])renderDetail(k);
@@ -225,12 +275,13 @@ app.addEventListener("input",function(e){
 app.addEventListener("change",function(e){if(e.target.id==="sort"){st.sort=e.target.value;saveSt();refreshGrid();}});
 app.addEventListener("click",function(e){
   var t=e.target.closest("button"); if(!t)return;
+  if(t.dataset.say){toggleSay(t);return;}
   if(t.id==="clr"){st.q="";saveSt();renderList();document.getElementById("q").focus();return;}
   if(t.dataset.g){st.g=t.dataset.g;st.fav=false;st.tox=false;saveSt();renderList();return;}
   if(t.dataset.toxf){st.tox=!st.tox;if(st.tox){st.g="all";st.fav=false;}saveSt();renderList();return;}
   if(t.dataset.favf){st.fav=!st.fav;if(st.fav)st.g="all";saveSt();renderList();return;}
   if(t.dataset.fav){e.preventDefault();var id=t.dataset.fav;if(favs[id])delete favs[id];else favs[id]=1;saveFavs();
-    if(byId[pathKey()])renderDetail(id);else refreshGrid();}
+    if(byId[pathKey()]){stopSay();renderDetail(id);}else refreshGrid();}
 });
 
 /* nghiêng 3D theo con trỏ */
