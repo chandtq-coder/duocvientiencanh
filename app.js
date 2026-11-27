@@ -110,14 +110,13 @@ function refreshGrid(){
 }
 
 /* Pinyin trên đầu chữ Hán (data/pinyin.js) và loa đọc tiếng Trung bằng giọng có sẵn của thiết bị */
-var PY=window.PY||{kinh:{},run:{}};
+var PY=window.PY||{kinh:{}};
 var HANRUN=/[\u3400-\u9fff\u{20000}-\u{2ffff}]+/gu;
 function rubyRun(run,toks){return Array.from(run).map(function(c,i){return toks[i]?'<ruby>'+c+'<rt>'+esc(toks[i])+'</rt></ruby>':c;}).join("");}
 function rubyKinh(h){
   var t=(PY.kinh[h.id]||"").split(" "),i=0;
   return esc(h.kinh).replace(HANRUN,function(run){var n=Array.from(run).length,part=t.slice(i,i+n);i+=n;return rubyRun(run,part);});
 }
-function rubySrc(s){return esc(s).replace(HANRUN,function(run){return PY.run[run]?rubyRun(run,PY.run[run].split(" ")):run;});}
 var synth=("speechSynthesis" in window&&"SpeechSynthesisUtterance" in window)?window.speechSynthesis:null;
 var saying=null,sayQueue=[];
 if(synth){synth.getVoices();}
@@ -197,7 +196,7 @@ function renderDetail(id){
    '<div><dt>Tính (性)</dt><dd>'+esc(h.tinh)+'</dd></div>'+
    '<div><dt>Vị (味)</dt><dd>'+esc(h.vj)+'</dd></div>'+
    '<div><dt>Quy kinh (歸經)</dt><dd>'+esc(h.qk)+'</dd></div>'+
-   '<div><dt>Nguồn cổ</dt><dd class="src">'+rubySrc(h.src)+((h.src||"").match(HANRUN)?'<div class="sayrow">'+sayBtn(h.src.match(HANRUN).join("，"),"Đọc tên sách")+'</div>':'')+'</dd></div>'+
+   '<div><dt>Nguồn cổ</dt><dd>'+esc(h.src)+'</dd></div>'+
    '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>'+
    (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><div class="sayrow">'+sayBtn(h.kinh,"Đọc cổ thư")+'</div><p class="z" lang="zh-Hant">'+rubyKinh(h)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
