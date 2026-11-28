@@ -460,3 +460,22 @@ ruby rt{font:500 .5em/1.2 var(--sans);letter-spacing:0;color:var(--lotus);-webki
 .say:hover{border-color:var(--jade2)}
 .say[aria-pressed="true"]{background:var(--jade2);border-color:var(--jade2);color:var(--bg,#fff)}
 .say-note{font-size:12.5px;color:var(--mut);flex-basis:100%}
+
+/* trang chủ: hai khu vườn */
+.portals{list-style:none;margin:10px 0 24px;padding:0;display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.portals{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.portals .portal .ph{aspect-ratio:16/10}
+.portals .portal .tx{padding:16px 18px 20px}
+.portals h2{margin:0;font-size:24px;color:var(--jade2)}
+.portals .zh{margin:2px 0 8px;font-size:22px;color:var(--gold);letter-spacing:.2em}
+.portals p{margin:6px 0}
+.portals .n{color:var(--mut)}
+.portals .go{display:inline-block;margin-top:8px;padding:8px 18px;border-radius:999px;background:var(--jade2);color:var(--bg);font-weight:700}
+.sechead{text-align:center;padding:6px 6px 4px}
+.sechead h1{margin:4px 0 0;font-size:clamp(28px,6vw,44px);line-height:1.25;color:var(--jade2)}
+.sechead .han{margin:0;font-size:24px;color:var(--gold);letter-spacing:.25em}
+.sechead .lead{max-width:640px;margin:10px auto 0;color:var(--mut)}
+.sectabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0}
+.sectabs a{text-decoration:none}
+.sectabs a[aria-current="page"]{background:var(--jade2);border-color:var(--jade2);color:var(--bg)}
+.twin{margin:12px 0 0;font-size:14px}

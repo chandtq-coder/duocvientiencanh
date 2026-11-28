@@ -1,7 +1,18 @@
 var BASE=(function(){try{return new URL('./',document.currentScript.src).pathname;}catch(e){return location.pathname.replace(/[^\/]*$/,'');}})();
 (function(){
 "use strict";
-var H = window.HERBS || [], CR = window.CREDITS || {};
+var CN = window.HERBS || [], VN = window.HERBS_VN || [], CR = window.CREDITS || {};
+var H = CN.concat(VN);
+/* hai mục của Dược Viên */
+var SECS = {
+  cn:{path:"trung-hoa",name:"Thảo Dược Trung Hoa",zh:"中草藥",ic:"🏯",list:CN,
+      ph:"Tìm: 人參, 人参, rénshēn, nhân sâm, bổ khí…",hint:"Gõ chữ Hán (phồn/giản), pinyin (có hoặc không dấu thanh), tên Việt, tên khoa học hoặc công dụng.",
+      about:"Dược liệu theo Trung y, mỗi vị có chữ phồn thể, giản thể, pinyin và tên Hán Việt."},
+  vn:{path:"viet-nam",name:"Thảo Dược Việt Nam",zh:"南藥",ic:"🌾",list:VN,
+      ph:"Tìm: đinh lăng, rau má, Polyscias, thanh nhiệt…",hint:"Gõ tên Việt (có hoặc không dấu), tên gọi khác, tên khoa học hoặc công dụng.",
+      about:"Cây thuốc quen thuộc trong dân gian và y học cổ truyền Việt Nam."}
+};
+var cur="cn";
 var app = document.getElementById("app");
 
 var GROUPS = [
@@ -13,6 +24,8 @@ var GROUPS = [
 var GICON={bo:"🌱",giaibieu:"🍃",thanhnhiet:"❄️",taha:"🌊",loithuy:"💧",only:"🔥",hoathuyet:"🌸",hoadam:"🍵",thusap:"🍇",khuphong:"🦴",lykhi:"🍊",khutrung:"🐛",congdoc:"☠️"};
 var GNAME = {}; GROUPS.forEach(function(g){GNAME[g[0]]=g[1];});
 var TOX = window.TOX || {}, UNV = window.UNVERIFIED || {}, FIX = window.FIXED || {};
+CN.forEach(function(h){h.sec="cn";});
+VN.forEach(function(h){h.sec="vn";h.t=h.han||"";h.s=h.hans||h.han||"";h.py=h.py||"";if(h.tox)TOX[h.id]=h.tox;});
 /* Nguồn tham khảo cho vị chưa đối chiếu được Dược điển: ưu tiên nguồn cụ thể đã tìm thấy (REFS), nếu thiếu thì ghi giáo trình + y văn */
 function refSrc(h){
   var R=(window.REFS||{})[h.id],r=[];
@@ -48,18 +61,19 @@ var favs={};
 try{favs=JSON.parse(localStorage.getItem("ttd-favs")||"{}")||{};}catch(e){favs={};}
 function saveFavs(){try{localStorage.setItem("ttd-favs",JSON.stringify(favs));}catch(e){}}
 
-/* trạng thái danh sách */
-var st={q:"",g:"all",fav:false,tox:false,sort:"vi"};
-try{var s0=JSON.parse(sessionStorage.getItem("ttd-st")||"null");if(s0)st=s0;}catch(e){}
-function saveSt(){try{sessionStorage.setItem("ttd-st",JSON.stringify(st));}catch(e){}}
+/* trạng thái danh sách (riêng cho từng mục) */
+var STS={cn:{q:"",g:"all",fav:false,tox:false,sort:"vi"},vn:{q:"",g:"all",fav:false,tox:false,sort:"vi"}};
+try{var s0=JSON.parse(sessionStorage.getItem("ttd-st2")||"null");if(s0&&s0.cn&&s0.vn)STS=s0;}catch(e){}
+var st=STS.cn;
+function saveSt(){try{sessionStorage.setItem("ttd-st2",JSON.stringify(STS));}catch(e){}}
 
 function img(h,cls){
-  return '<img src="img/'+h.id+'.webp" alt="'+esc(h.vi+" – "+h.t+" – "+h.la)+'" loading="lazy" decoding="async" '+(cls||"")+' onerror="this.replaceWith(Object.assign(document.createElement(\'div\'),{className:\'han\',style:\'display:grid;place-items:center;height:100%;font-size:64px;color:#a79e8a\',textContent:\''+h.t.charAt(0)+'\'}))">';
+  return '<img src="img/'+h.id+'.webp" alt="'+esc([h.vi,h.t,h.la].filter(Boolean).join(" – "))+'" loading="lazy" decoding="async" '+(cls||"")+' onerror="this.replaceWith(Object.assign(document.createElement(\'div\'),{className:\'han\',style:\'display:grid;place-items:center;height:100%;font-size:64px;color:#a79e8a\',textContent:\''+(h.t||h.vi).charAt(0)+'\'}))">';
 }
 
 function filtered(){
   var q=norm(st.q.trim()),words=q?q.split(/\s+/):[];
-  var out=H.filter(function(h){
+  var out=SECS[cur].list.filter(function(h){
     if(st.g!=="all"&&h.g!==st.g)return false;
     if(st.fav&&!favs[h.id])return false;
     if(st.tox&&!TOX[h.id])return false;
@@ -71,40 +85,64 @@ function filtered(){
     out.sort(function(a,b){return norm(a.py).localeCompare(norm(b.py));});
   } else if(st.sort==="han"){
     out.sort(function(a,b){return a.t.localeCompare(b.t,"zh");});
+  } else if(st.sort==="la"){
+    out.sort(function(a,b){return a.la.localeCompare(b.la);});
   }
   return out;
 }
 
+/* tên loài (2 từ đầu của tên khoa học) */
+function binom(s){return String(s||"").split(/\s+/).slice(0,2).join(" ");}
 function cardHTML(h){
-  return '<li class="card"><a href="'+BASE+h.id+'"><div class="ph">'+img(h)+'<span class="gi" title="'+esc(GNAME[h.g]||"")+'">'+(GICON[h.g]||"🌿")+'</span><span class="zhov han">'+esc(h.t)+'</span></div><div class="tx">'+
-   '<div class="py">'+esc(h.py)+'</div><div class="vi">'+esc(h.vi)+'</div>'+(h.s!==h.t?'<div class="alt han">'+esc(h.s)+'</div>':'')+toxBadge(h.id)+'</div></a>'+
+  return '<li class="card"><a href="'+BASE+h.id+'"><div class="ph">'+img(h)+'<span class="gi" title="'+esc(GNAME[h.g]||"")+'">'+(GICON[h.g]||"🌿")+'</span>'+(h.t?'<span class="zhov han">'+esc(h.t)+'</span>':'')+'</div><div class="tx">'+
+   '<div class="py">'+(h.sec==="vn"?'<i>'+esc(binom(h.la))+'</i>':esc(h.py))+'</div><div class="vi">'+esc(h.vi)+'</div>'+(h.s!==h.t?'<div class="alt han">'+esc(h.s)+'</div>':'')+toxBadge(h.id)+'</div></a>'+
    '<button class="fav" data-fav="'+h.id+'" aria-pressed="'+(!!favs[h.id])+'" aria-label="Yêu thích '+esc(h.vi)+'">'+(favs[h.id]?"♥":"♡")+'</button></li>';
 }
 
+function heroHTML(lead){
+  return '<div class="heroTop"><span class="lantern l1"></span><span class="lantern l2"></span><h1 class="big">藥園仙境</h1><p class="sub">Dược Viên Tiên Cảnh</p><p class="lead">'+lead+'</p></div>';
+}
+function zones(list){
+  return GROUPS.map(function(g){return {k:g[0],label:g[1],n:list.filter(function(h){return h.g===g[0];}).length};}).filter(function(z){return z.n;});
+}
+function renderHome(){
+  var cards=["cn","vn"].map(function(k){
+    var S=SECS[k],pics=S.list.filter(function(h){return CR[h.id];}),d=Math.floor(Date.now()/864e5),pic=pics.length?pics[d%pics.length]:S.list[0];
+    return '<li class="card portal"><a href="'+BASE+S.path+'"><div class="ph">'+(pic?img(pic):'')+'<span class="gi" aria-hidden="true">'+S.ic+'</span><span class="zhov han">'+S.zh+'</span></div>'+
+      '<div class="tx"><h2>'+S.name+'</h2><p class="han zh">'+S.zh+'</p><p>'+S.about+'</p><p class="n"><b>'+S.list.length+'</b> '+(k==="cn"?"vị dược liệu":"cây thuốc")+' · '+zones(S.list).length+' khu</p><span class="go">Vào vườn →</span></div></a></li>';
+  }).join("");
+  app.innerHTML=heroHTML('Dược Viên gồm hai khu vườn: Thảo Dược Trung Hoa và Thảo Dược Việt Nam.')+'<ul class="portals">'+cards+'</ul>';
+  reveal(app);enter();
+}
 function renderList(){
-  var nTox=H.filter(function(h){return TOX[h.id];}).length;
-  var chips='<button class="chip" aria-pressed="'+(st.g==="all"&&!st.fav&&!st.tox)+'" data-g="all">Tất cả ('+H.length+')</button>'+
+  var S=SECS[cur],L=S.list;st=STS[cur];
+  var nTox=L.filter(function(h){return TOX[h.id];}).length,Z=zones(L);
+  var chips='<button class="chip" aria-pressed="'+(st.g==="all"&&!st.fav&&!st.tox)+'" data-g="all">Tất cả ('+L.length+')</button>'+
    '<button class="chip chip-tox" aria-pressed="'+st.tox+'" data-toxf="1">☠ Có độc / thận trọng · '+nTox+'</button>'+
-   GROUPS.map(function(g){var n=H.filter(function(h){return h.g===g[0];}).length;return '<button class="chip" aria-pressed="'+(st.g===g[0])+'" data-g="'+g[0]+'">'+(GICON[g[0]]||"")+' '+esc(g[1])+' · '+n+'</button>';}).join("")+
+   Z.map(function(z){return '<button class="chip" aria-pressed="'+(st.g===z.k)+'" data-g="'+z.k+'">'+(GICON[z.k]||"")+' '+esc(cur==="vn"?plain(z.label):z.label)+' · '+z.n+'</button>';}).join("")+
    '<button class="chip" aria-pressed="'+st.fav+'" data-favf="1">♥ Đã lưu</button>';
-  var d=new Date(),td=H[(Math.floor((d-new Date(d.getFullYear(),0,0))/864e5))%H.length];
+  var d=new Date(),td=L[(Math.floor((d-new Date(d.getFullYear(),0,0))/864e5))%(L.length||1)];
   app.innerHTML=
-   '<div class="heroTop"><span class="lantern l1"></span><span class="lantern l2"></span><h1 class="big">藥園仙境</h1><p class="sub">Dược Viên Tiên Cảnh</p>'+
-   '<p class="lead">Dược Viên gồm: '+H.length+' vị dược liệu được chia thành '+GROUPS.length+' khu: '+GROUPS.map(function(g){var n=H.filter(function(h){return h.g===g[0];}).length;return (GICON[g[0]]||"")+" "+g[1].replace(/\s*[一-鿿]+$/,"")+" ("+n+")";}).join(" · ")+'.</p></div>'+
-   '<a class="today" href="'+BASE+td.id+'"><div class="ph">'+img(td)+'</div><div class="tx"><div class="eyebrow">✦ Vị thuốc hôm nay</div><div class="zh han">'+esc(td.t)+'</div><div class="py" style="color:var(--lotus)">'+esc(td.py)+'</div><div class="vi">'+esc(td.vi)+'</div><p>'+esc(td.cat)+' · '+esc(td.tinh.split(".")[0].split(";")[0])+'</p></div></a>'+
+   '<a class="back" href="'+BASE+'">← Dược Viên</a>'+
+   '<div class="sechead"><h1>'+S.name+'</h1><p class="han">'+S.zh+'</p>'+
+   '<p class="lead">'+S.name+' gồm '+L.length+(cur==="cn"?' vị dược liệu':' cây thuốc')+' được chia thành '+Z.length+' khu: '+Z.map(function(z){return (GICON[z.k]||"")+" "+plain(z.label)+" ("+z.n+")";}).join(" · ")+'.</p>'+
+   '<nav class="sectabs" aria-label="Chọn khu vườn">'+["cn","vn"].map(function(k){return '<a class="chip" href="'+BASE+SECS[k].path+'"'+(k===cur?' aria-current="page"':'')+'>'+SECS[k].ic+' '+SECS[k].name+'</a>';}).join("")+'</nav></div>'+
+   (td?'<a class="today" href="'+BASE+td.id+'"><div class="ph">'+img(td)+'</div><div class="tx"><div class="eyebrow">✦ '+(cur==="cn"?'Vị thuốc':'Cây thuốc')+' hôm nay</div>'+(td.t?'<div class="zh han">'+esc(td.t)+'</div>':'')+'<div class="py" style="color:var(--lotus)">'+(cur==="vn"?'<i>'+esc(binom(td.la))+'</i>':esc(td.py))+'</div><div class="vi">'+esc(td.vi)+'</div><p>'+esc(td.cat)+' · '+esc(td.tinh.split(".")[0].split(";")[0])+'</p></div></a>':'')+
    '<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>'+
-   '<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Tìm: 人參, 人参, rénshēn, nhân sâm, bổ khí…" value="'+esc(st.q)+'" aria-label="Tìm dược liệu">'+
+   '<input id="q" type="search" inputmode="search" autocomplete="off" placeholder="'+S.ph+'" value="'+esc(st.q)+'" aria-label="Tìm dược liệu">'+
    (st.q?'<button id="clr" aria-label="Xóa">×</button>':'')+'</div>'+
-   '<p class="hint">Gõ chữ Hán (phồn/giản), pinyin (có hoặc không dấu thanh), tên Việt, tên khoa học hoặc công dụng.</p>'+
+   '<p class="hint">'+S.hint+'</p>'+
    '<div class="chips" role="group" aria-label="Nhóm dược">'+chips+'</div>'+
-   '<div class="bar"><span id="cnt"></span><label>Sắp xếp <select id="sort"><option value="vi">A→Z (Việt)</option><option value="py">Pinyin</option><option value="han">Chữ Hán</option></select></label></div>'+
+   '<div class="bar"><span id="cnt"></span><label>Sắp xếp <select id="sort"><option value="vi">A→Z (Việt)</option>'+(cur==="cn"?'<option value="py">Pinyin</option><option value="han">Chữ Hán</option>':'<option value="la">Tên khoa học</option>')+'</select></label></div>'+
    '<ul class="grid" id="grid"></ul>';
   document.getElementById("sort").value=st.sort;
   refreshGrid();enter();
 }
+/* nhãn khu bỏ phần chữ Hán phía sau */
+function plain(label){return label.replace(/\s*[\u3400-\u9fff]+$/,"");}
 function refreshGrid(){
   var r=filtered();
-  document.getElementById("cnt").textContent=r.length+" vị";
+  document.getElementById("cnt").textContent=r.length+(cur==="cn"?" vị":" cây");
   document.getElementById("grid").innerHTML=r.length?r.map(cardHTML).join(""):'<li class="empty" style="grid-column:1/-1">Không có vị nào khớp. Thử bỏ dấu hoặc gõ ngắn hơn.</li>';
   reveal(document.getElementById("grid"));
 }
@@ -169,21 +207,26 @@ function loadExt(id){
 }
 
 function renderDetail(id){
-  var h=byId[id]; if(!h){history.replaceState(null,"",BASE);renderList();return;}
-  var i=H.indexOf(h),p=H[(i+H.length-1)%H.length],n=H[(i+1)%H.length],c=CR[id];
-  document.title=h.vi+" "+h.t+" · Trung Thảo Dược";
+  var h=byId[id]; if(!h){history.replaceState(null,"",BASE);renderHome();return;}
+  cur=h.sec;st=STS[cur];
+  var vn=cur==="vn",L=SECS[cur].list,i=L.indexOf(h),p=L[(i+L.length-1)%L.length],n=L[(i+1)%L.length],c=CR[id];
+  var twin=vn?CN.filter(function(x){return binom(x.la)===binom(h.la);})[0]:VN.filter(function(x){return binom(x.la)===binom(h.la);})[0];
+  document.title=h.vi+(h.t?" "+h.t:"")+" · Dược Viên";
   var cap=c?'Ảnh: '+esc(c.artist||"Wikimedia Commons")+' · '+esc(c.lic)+' · <a href="'+esc(c.page)+'" target="_blank" rel="noopener">nguồn</a>'+(c.note?'<br><b>'+esc(c.note)+'</b>':''):'';
   var tc=tinhClass(h.tinh);
   app.innerHTML=
-   '<a class="back" href="'+BASE+'">← Danh sách</a>'+
-   '<div class="hero"><span class="water han" aria-hidden="true">'+esc(h.t.charAt(0))+'</span><figure><div class="frame">'+img(h)+'</div><figcaption>'+cap+'</figcaption></figure>'+
+   '<a class="back" href="'+BASE+SECS[cur].path+'">← '+SECS[cur].name+'</a>'+
+   '<div class="hero"><span class="water han" aria-hidden="true">'+esc((h.t||h.vi).charAt(0))+'</span><figure><div class="frame">'+img(h)+'</div><figcaption>'+cap+'</figcaption></figure>'+
    '<div class="names"><h1>'+esc(h.vi)+'</h1><p class="al">'+esc(h.al)+'</p>'+
    '<div class="sayrow">'+sayBtn(h.s,"Đọc tên vị")+'</div>'+
+   (vn?'<dl class="four"><div class="vn"><dt>Tên Việt</dt><dd>'+esc(h.vi)+'</dd></div><div class="py"><dt>Tên khoa học</dt><dd><i>'+esc(binom(h.la))+'</i></dd></div>'+
+     (h.t?'<div><dt>Chữ Hán</dt><dd class="han">'+esc(h.t)+'</dd></div><div class="py"><dt>Pinyin 拼音</dt><dd>'+esc(h.py)+'</dd></div>':'')+'</dl>':
    '<dl class="four"><div><dt>Phồn thể 繁體</dt><dd class="han">'+esc(h.t)+'</dd></div>'+
    '<div><dt>Giản thể 简体</dt><dd class="han">'+esc(h.s)+'</dd></div>'+
    '<div class="py"><dt>Pinyin 拼音</dt><dd>'+esc(h.py)+'</dd></div>'+
-   '<div class="vn"><dt>Chữ Việt (Hán Việt)</dt><dd>'+esc(h.vi)+'</dd></div></dl>'+
-   '<div class="tags"><span class="tag '+tc+'">'+esc(h.tinh.split(".")[0].split(";")[0])+'</span><span class="tag plain">Vị: '+esc(h.vj)+'</span><span class="tag plain">'+esc(GNAME[h.g]||"")+'</span>'+
+   '<div class="vn"><dt>Chữ Việt (Hán Việt)</dt><dd>'+esc(h.vi)+'</dd></div></dl>')+
+   (twin?'<p class="twin"><a href="'+BASE+twin.id+'">'+SECS[twin.sec].ic+' Cùng loài trong '+SECS[twin.sec].name+': '+esc(twin.vi)+' →</a></p>':'')+
+   '<div class="tags"><span class="tag '+tc+'">'+esc(h.tinh.split(".")[0].split(";")[0])+'</span><span class="tag plain">Vị: '+esc(h.vj)+'</span><span class="tag plain">'+esc(vn?plain(GNAME[h.g]||""):GNAME[h.g]||"")+'</span>'+
    '<button class="chip" data-fav="'+h.id+'" aria-pressed="'+(!!favs[h.id])+'">'+(favs[h.id]?"♥ Đã lưu":"♡ Lưu")+'</button></div>'+
    (TOX[h.id]?'<div class="toxic toxic-'+TOX[h.id].lv+'" role="note"><b>'+TOXICON[TOX[h.id].lv]+' '+(TOX[h.id].lab.indexOf(TOXLBL[TOX[h.id].lv])===0?'':TOXLBL[TOX[h.id].lv]+' — ')+esc(TOX[h.id].lab)+'</b><br>'+esc(TOX[h.id].txt)+'</div>':'<div class="toxic toxic-ok">Không có cảnh báo độc tính riêng ở liều thông thường, nhưng vẫn cần tuân liều và hỏi thầy thuốc khi có bệnh nền, có thai, hay đang dùng thuốc.</div>')+
    '</div></div>'+
@@ -196,8 +239,9 @@ function renderDetail(id){
    '<div><dt>Tính (性)</dt><dd>'+esc(h.tinh)+'</dd></div>'+
    '<div><dt>Vị (味)</dt><dd>'+esc(h.vj)+'</dd></div>'+
    '<div><dt>Quy kinh (歸經)</dt><dd>'+esc(h.qk)+'</dd></div>'+
+   (vn?'<div><dt>Tài liệu tham khảo</dt><dd>'+esc(h.src)+'</dd></div><div><dt>Kiểm chứng</dt><dd><span class="vf vf-no">⚠ Chưa đối chiếu Dược điển Việt Nam</span><br><small>Nội dung tham khảo, soạn từ kiến thức dược liệu phổ biến; cần người có chuyên môn rà soát.</small></dd></div></dl>':
    '<div><dt>Nguồn cổ</dt><dd>'+esc(h.src)+'</dd></div>'+
-   '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>'+
+   '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>')+
    (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><div class="sayrow">'+sayBtn(h.kinh,"Đọc cổ thư")+'</div><p class="z" lang="zh-Hant">'+rubyKinh(h)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
    sec("科","Công dụng theo khoa học hiện đại",h.sci,"","sci")+
@@ -212,14 +256,15 @@ function renderAbout(){
   document.title="Giới thiệu · Trung Thảo Dược";
   var rows=H.filter(function(h){return CR[h.id];}).map(function(h){var c=CR[h.id];return '<li>'+esc(h.vi)+' — '+esc(c.artist||"")+', '+esc(c.lic)+' (<a href="'+esc(c.page)+'" target="_blank" rel="noopener">Commons</a>)</li>';}).join("");
   app.innerHTML='<div class="prose"><h1>Giới thiệu</h1>'+
-  '<p><b>Trung Thảo Dược</b> là từ điển tra cứu '+H.length+' vị dược liệu Trung Hoa (中草藥), mỗi vị có đủ bốn kiểu chữ: <b>phồn thể</b>, <b>giản thể</b>, <b>pinyin</b> và <b>chữ Việt (Hán Việt)</b>. Ứng dụng chạy offline sau lần mở đầu tiên và có thể cài như app (PWA).</p>'+
+  '<p><b>Dược Viên</b> gồm hai mục: <b>Thảo Dược Việt Nam</b> ('+VN.length+' cây thuốc, nội dung tham khảo chưa đối chiếu Dược điển Việt Nam) và <b>Thảo Dược Trung Hoa</b>.</p>'+
+  '<p><b>Thảo Dược Trung Hoa</b> là từ điển tra cứu '+CN.length+' vị dược liệu Trung Hoa (中草藥), mỗi vị có đủ bốn kiểu chữ: <b>phồn thể</b>, <b>giản thể</b>, <b>pinyin</b> và <b>chữ Việt (Hán Việt)</b>. Ứng dụng chạy offline sau lần mở đầu tiên và có thể cài như app (PWA).</p>'+
   '<h2>Nguồn tham khảo</h2><ul>'+
   '<li>《神農本草經》(Thần Nông Bản Thảo Kinh, khoảng thế kỷ 1–2) — chia thuốc làm Thượng, Trung, Hạ phẩm; các câu trích trong ứng dụng.</li>'+
   '<li>《名醫別錄》, 《新修本草》(659), 《開寶本草》(973), 《本草綱目》(1578), 《本草從新》(1757) — các bản thảo kế tiếp.</li>'+
   '<li>《中藥學》 (giáo trình Trung dược học) — cách phân nhóm công năng (giải biểu, thanh nhiệt, bổ hư…).</li>'+
   '<li>《中華人民共和國藥典》 (Dược điển Trung Quốc) — liều dùng tham khảo, bộ phận dùng, tính vị quy kinh.</li>'+
   '<li>《中華藥典》 (Dược điển Đài Loan) và 藥園導覽手冊 (cẩm nang vườn thuốc, Khoa Dược học Trung Quốc &amp; Tài nguyên Trung y, Đại học Y Trung Quốc Đài Loan — <a href="https://cmuscmr.cmu.edu.tw/page/151" target="_blank" rel="noopener">cmuscmr.cmu.edu.tw</a>) — là nguồn đối chiếu tên gọi, loài và hình thái; nên so sánh thêm khi dùng nghiêm túc.</li>'+
-  '<li><b>Đối chiếu ngày 18/11/2026:</b> '+(H.length-Object.keys(UNV).length)+'/'+H.length+' vị đã được so với Dược điển Trung Quốc 2020 (loài gốc, tính, vị, quy kinh, liều, nhãn độc, câu kiêng kỵ) qua bản trích của Shennong Alpha (Đại học Westlake) hoặc bản quét trang in Dược điển do bên thứ ba lưu trữ (đọc bằng mắt, có thể sai dấu câu) — không phải nguồn chính thức của Ủy ban Dược điển, <u>chưa so với sách in</u>. '+Object.keys(UNV).length+' vị chưa tìm được nguyên văn nên ghi rõ ‘chưa đối chiếu’. Bản 《中華藥典》 Đài Loan <u>chưa</u> đối chiếu.</li>'+
+  '<li><b>Đối chiếu ngày 18/11/2026:</b> '+(CN.length-Object.keys(UNV).length)+'/'+CN.length+' vị đã được so với Dược điển Trung Quốc 2020 (loài gốc, tính, vị, quy kinh, liều, nhãn độc, câu kiêng kỵ) qua bản trích của Shennong Alpha (Đại học Westlake) hoặc bản quét trang in Dược điển do bên thứ ba lưu trữ (đọc bằng mắt, có thể sai dấu câu) — không phải nguồn chính thức của Ủy ban Dược điển, <u>chưa so với sách in</u>. '+Object.keys(UNV).length+' vị chưa tìm được nguyên văn nên ghi rõ ‘chưa đối chiếu’. Bản 《中華藥典》 Đài Loan <u>chưa</u> đối chiếu.</li>'+
   '<li>Dữ liệu hoạt chất và nghiên cứu: các tổng quan khoa học tiền lâm sàng/lâm sàng công bố; chỉ nêu ở mức mô tả, không khẳng định hiệu quả điều trị.</li></ul>'+
   '<h2>Cách đọc tính – vị – quy kinh</h2><table><tr><th>Tính (性)</th><td><span class="tag hot">Nóng</span> <span class="tag warm">Ấm</span> <span class="tag neutral">Bình</span> <span class="tag cold">Mát / Lạnh</span> — mô tả khuynh hướng làm ấm hay làm mát cơ thể, không phải nhiệt độ thực.</td></tr>'+
   '<tr><th>Vị (味)</th><td>Cay, ngọt, chua, đắng, mặn (+ nhạt, chát); mỗi vị gắn với một kiểu tác dụng (cay: tán, ngọt: bổ…).</td></tr>'+
@@ -232,13 +277,15 @@ function renderAbout(){
 
 /* Địa chỉ gọn, không dùng dấu #: /ma-xi-hien (vị thuốc), /gioi-thieu, gốc = danh sách.
    Vẫn nhận link cũ #/h/id, #id, #/about và tự đổi sang địa chỉ mới. */
+function secOf(k){return k===SECS.cn.path?"cn":k===SECS.vn.path?"vn":"";}
+function isPage(k){return !!(byId[k]||k==="gioi-thieu"||secOf(k));}
 function pathKey(){
   var p=location.pathname,k=p.indexOf(BASE)===0?p.slice(BASE.length):"";
   k=k.replace(/^index\.html$/,"").replace(/\/+$/,"");
   if(!k&&location.hash){
     k=location.hash.replace(/^#\/?/,"").replace(/^h\//,"").replace(/\/$/,"");
     if(k==="about")k="gioi-thieu";
-    if(byId[k]||k==="gioi-thieu")history.replaceState(null,"",BASE+k);else k="";
+    if(isPage(k))history.replaceState(null,"",BASE+k);else k="";
   }
   return k;
 }
@@ -248,7 +295,8 @@ function route(){
   document.querySelectorAll("[data-nav]").forEach(function(a){a.classList.toggle("on",(a.dataset.nav==="about")===(k==="gioi-thieu"));});
   if(byId[k])renderDetail(k);
   else if(k==="gioi-thieu")renderAbout();
-  else {document.title="Trung Thảo Dược · Tra cứu dược liệu";renderList();}
+  else if(secOf(k)){cur=secOf(k);document.title=SECS[cur].name+" · Dược Viên";renderList();window.scrollTo({top:0,behavior:"instant"});}
+  else {document.title="Dược Viên Tiên Cảnh · Tra cứu dược liệu";renderHome();}
 }
 window.addEventListener("popstate",route);
 window.addEventListener("hashchange",route);
@@ -258,7 +306,7 @@ document.addEventListener("click",function(e){
   var u=new URL(a.href,location.href);
   if(u.origin!==location.origin||u.pathname.indexOf(BASE)!==0||u.hash)return;
   var k=u.pathname.slice(BASE.length).replace(/\/+$/,"");
-  if(k===""||k==="gioi-thieu"||byId[k]){
+  if(k===""||isPage(k)){
     e.preventDefault();
     if(u.pathname!==location.pathname)history.pushState(null,"",u.pathname);
     route();
