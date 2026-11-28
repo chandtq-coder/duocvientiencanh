@@ -258,6 +258,11 @@ function dtlHTML(h){
    '<p class="dtl-src">Tóm lược từ ‘Những cây thuốc và vị thuốc Việt Nam’ – GS.TS Đỗ Tất Lợi'+(d.pages?', trang '+esc(d.pages):'')+'. Nguồn: <a href="'+esc(d.link)+'" target="_blank" rel="noopener">VNRAS.COM – đọc bài đầy đủ</a></p></section>';
 }
 
+/* liều dùng ghi theo từng nguồn */
+function dosesHTML(h){
+  return '<div class="doses"><h3>Liều dùng theo nguồn</h3><ul>'+h.doses.map(function(d){return '<li><b>'+esc(d[0])+':</b> '+esc(d[1])+'</li>';}).join("")+'</ul></div>';
+}
+
 function renderDetail(id){
   var h=byId[id]; if(!h){history.replaceState(null,"",BASE);renderHome();return;}
   cur=h.sec;st=STS[cur];
@@ -299,7 +304,7 @@ function renderDetail(id){
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
    sec("科","Công dụng theo khoa học hiện đại",h.sci,"","sci")+
    sec("民","Công dụng dân gian &amp; y học cổ truyền".replace("&amp;","&"),h.folk,"","folk")+
-   sec("用","Cách dùng",h.use+(h.dose?" Liều tham khảo: "+h.dose+".":""),"","use")+
+   (h.doses?sec("用","Cách dùng",h.use,"","use").replace('<div class="ext"',dosesHTML(h)+'<div class="ext"'):sec("用","Cách dùng",h.use+(h.dose?" Liều tham khảo: "+h.dose+".":""),"","use"))+
    sec("慎","Kiêng kỵ &amp; thận trọng".replace("&amp;","&"),h.avoid,"warn","avoid")+
    '<div id="refs"></div>'+
    '<div class="pager"><a href="'+BASE+p.id+'"><small>← Trước</small>'+esc(p.vi)+' '+esc(p.t)+'</a><a href="'+BASE+n.id+'"><small>Sau →</small>'+esc(n.vi)+' '+esc(n.t)+'</a></div>';

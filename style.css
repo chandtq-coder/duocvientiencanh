@@ -510,3 +510,9 @@ ruby rt{font:500 .5em/1.2 var(--sans);letter-spacing:0;color:var(--lotus);-webki
 .dtl h3{margin:14px 0 4px;font-size:16px;color:var(--jade2)}
 .dtl .dtl-note{margin-top:14px;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--red) 10%,transparent)}
 .dtl .dtl-src{font-size:13px;color:var(--mut);overflow-wrap:anywhere}
+
+/* liều dùng theo nguồn */
+.doses{margin:12px 0;padding:10px 14px;border-radius:14px;border:1px solid var(--edge);background:var(--glass2)}
+.doses h3{margin:0 0 6px;font-size:16px;color:var(--jade2)}
+.doses ul{margin:0;padding-left:18px}
+.doses li{margin:6px 0;line-height:1.55}
