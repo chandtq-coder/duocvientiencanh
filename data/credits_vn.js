@@ -1,24 +1,27 @@
 window.CREDITS=Object.assign(window.CREDITS||{},{
  "vn-la-mo": {
-  "file": "Lá mơ lông.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Bùi Thụy Đào Nguyên",
-  "page": "https://commons.wikimedia.org/wiki/File:L%C3%A1_m%C6%A1_l%C3%B4ng.jpg",
-  "note": ""
+  "file": "mo-tam-the-1.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/mo-tam-the-day-mo-long-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-dinh-lang": {
-  "file": "Fruticosus leaf.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "DXLINH",
-  "page": "https://commons.wikimedia.org/wiki/File:Fruticosus_leaf.jpg",
-  "note": ""
+  "file": "dinh-lang-2.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/dinh-lang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-ca-gai-leo": {
-  "file": "iNaturalist 27813411 photo 43314631",
-  "lic": "CC BY-NC 4.0",
-  "artist": "Luan Mai Sy (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/27813411",
-  "note": "Chụp tại Việt Nam"
+  "file": "ca-gai-leo.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-ca-gai-leo-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-xa-den": {
   "file": "Celastrus hindsii kz01.jpg",
@@ -35,18 +38,20 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": ""
  },
  "vn-diep-ha-chau": {
-  "file": "Diệp hạ châu.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Bùi Thụy Đào Nguyên",
-  "page": "https://commons.wikimedia.org/wiki/File:Di%E1%BB%87p_h%E1%BA%A1_ch%C3%A2u.jpg",
-  "note": ""
+  "file": "cho-de-rang-cua-2.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-cho-de-rang-cua/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-la-lot": {
-  "file": "Lá lốt.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Lê Huỳnh Bộ",
-  "page": "https://commons.wikimedia.org/wiki/File:L%C3%A1_l%E1%BB%91t.jpg",
-  "note": ""
+  "file": "la-lot.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-la-lot-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-rau-ma": {
   "file": "iNaturalist 265794988 photo 477485299",
@@ -56,18 +61,20 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam"
  },
  "vn-co-muc": {
-  "file": "iNaturalist 184485891 photo 322042677",
-  "lic": "CC BY-NC 4.0",
-  "artist": "sucker69420 (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/184485891",
-  "note": "Chụp tại Việt Nam"
+  "file": "co-nho-noi-1.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/co-nho-noi-cay-co-muc-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-tia-to": {
-  "file": "iNaturalist 333517078 photo 605514874",
-  "lic": "CC BY-NC 4.0",
-  "artist": "vsyrop (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/333517078",
-  "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
+  "file": "tia-to.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-tia-to-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-ngai-cuu": {
   "file": "iNaturalist 22509775 photo 34874000",
@@ -77,31 +84,35 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam · Artemisia vulgaris · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
  },
  "vn-nghe-vang": {
-  "file": "Curcuma longa roots.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Simon A. Eugster",
-  "page": "https://commons.wikimedia.org/wiki/File:Curcuma_longa_roots.jpg",
-  "note": ""
+  "file": "nghe-1.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/nghe-khuong-hoang-uat-kim-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-sa": {
-  "file": "iNaturalist 277260901 photo 497860269",
-  "lic": "CC BY-NC 4.0",
-  "artist": "Dmytro Kobzar (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/277260901",
-  "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
+  "file": "sa-2.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-sa-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-lac-tien": {
-  "file": "iNaturalist 141449509 photo 242330541",
-  "lic": "CC BY-NC 4.0",
-  "artist": "onidiras-iNaturalist (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/141449509",
-  "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
+  "file": "cay-lac-tien-1.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-lac-tien-chum-bao-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-trinh-nu-hoang-cung": {
-  "file": "Crinum latifolium (1).jpg",
-  "lic": "CC BY-SA 2.0",
-  "artist": "Dinesh Valke from Thane, India",
-  "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium_(1).jpg",
-  "note": ""
+  "file": "trinh-nu-hoang-cung-2.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-trinh-nu-hoang-cung-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  }
 });

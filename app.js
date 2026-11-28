@@ -248,6 +248,16 @@ function zoom(id,i){
   paint();if(!d.open)d.showModal();
 }
 
+/* tóm lược theo GS.TS Đỗ Tất Lợi (data/dtl_vn.js) */
+function dtlHTML(h){
+  var d=(window.DTL||{})[h.id];if(!d)return "";
+  return '<section class="s dtl"><h2><span aria-hidden="true">杜</span>Theo GS.TS Đỗ Tất Lợi</h2>'+
+   (d.quote?'<blockquote>‘'+esc(d.quote)+'’</blockquote>':'')+
+   d.sections.map(function(p){return '<h3>'+esc(p[0])+'</h3><p>'+esc(p[1])+'</p>';}).join("")+
+   '<p class="dtl-note"><b>Lưu ý khi đọc:</b> '+esc(d.note)+'</p>'+
+   '<p class="dtl-src">Tóm lược từ ‘Những cây thuốc và vị thuốc Việt Nam’ – GS.TS Đỗ Tất Lợi'+(d.pages?', trang '+esc(d.pages):'')+'. Nguồn: <a href="'+esc(d.link)+'" target="_blank" rel="noopener">VNRAS.COM – đọc bài đầy đủ</a></p></section>';
+}
+
 function renderDetail(id){
   var h=byId[id]; if(!h){history.replaceState(null,"",BASE);renderHome();return;}
   cur=h.sec;st=STS[cur];
@@ -285,7 +295,7 @@ function renderDetail(id){
    '<div><dt>Nguồn cổ</dt><dd>'+esc(h.src)+'</dd></div>'+
    '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>')+
    (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><div class="sayrow">'+sayBtn(h.kinh,"Đọc cổ thư")+'</div><p class="z" lang="zh-Hant">'+rubyKinh(h)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
-   galleryHTML(h)+videoHTML(h)+
+   dtlHTML(h)+galleryHTML(h)+videoHTML(h)+
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
    sec("科","Công dụng theo khoa học hiện đại",h.sci,"","sci")+
    sec("民","Công dụng dân gian &amp; y học cổ truyền".replace("&amp;","&"),h.folk,"","folk")+
@@ -314,7 +324,7 @@ function renderAbout(){
   '<tr><th>Vị (味)</th><td>Cay, ngọt, chua, đắng, mặn (+ nhạt, chát); mỗi vị gắn với một kiểu tác dụng (cay: tán, ngọt: bổ…).</td></tr>'+
   '<tr><th>Quy kinh (歸經)</th><td>Các tạng phủ/đường kinh mà vị thuốc ‘hướng tới’ trong lý luận Trung y.</td></tr></table>'+
   '<h2>Miễn trừ trách nhiệm</h2><p>Thông tin chỉ phục vụ học tập và tham khảo văn hóa – dược học; <b>không phải lời khuyên y tế</b>. Dược liệu có thể tương tác với thuốc, gây dị ứng, có độc hoặc không an toàn khi mang thai/cho con bú. Hãy hỏi thầy thuốc hoặc dược sĩ có chuyên môn trước khi dùng. Tuyệt đối không tự điều trị bệnh nặng (sốt rét, ung thư, tim mạch, đái tháo đường…) bằng dược liệu thay cho điều trị y khoa.</p>'+
-  '<h2>Nguồn ảnh &amp; giấy phép</h2><p class="cred">Ảnh lấy từ Wikimedia Commons và iNaturalist (giấy phép Creative Commons hoặc phạm vi công cộng; một số ảnh iNaturalist chỉ cho dùng phi thương mại – NC), đã thu nhỏ và nén WebP. Vui lòng giữ ghi công khi sử dụng lại. Với Hoàng liên và Trạch tả, ảnh là loài cùng chi (xem chú thích dưới ảnh).</p><ul class="cred">'+rows+'</ul>'+
+  '<h2>Nguồn ảnh &amp; giấy phép</h2><p class="cred">Mục Thảo Dược Việt Nam tham khảo sách của GS.TS Đỗ Tất Lợi; một số ảnh lấy từ <a href="https://vnras.com/duoc-lieu/" target="_blank" rel="noopener">VNRAS.COM</a> (ghi nguồn dưới từng ảnh). Ảnh còn lại lấy từ Wikimedia Commons và iNaturalist (giấy phép Creative Commons hoặc phạm vi công cộng; một số ảnh iNaturalist chỉ cho dùng phi thương mại – NC), đã thu nhỏ và nén WebP. Vui lòng giữ ghi công khi sử dụng lại. Với Hoàng liên và Trạch tả, ảnh là loài cùng chi (xem chú thích dưới ảnh).</p><ul class="cred">'+rows+'</ul>'+
   '<p><a class="btn" href="'+BASE+'">← Về tra cứu</a></p></div>';
   window.scrollTo({top:0,behavior:"instant"});enter();
 }

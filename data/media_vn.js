@@ -1,7 +1,25 @@
-/* Bộ ảnh (Wikimedia Commons, iNaturalist) và video YouTube cho cây thuốc Việt Nam */
+/* Bộ ảnh (VNRAS.COM, Wikimedia Commons, iNaturalist) và video YouTube cho cây thuốc Việt Nam */
 window.MEDIA={
  "vn-dinh-lang": {
   "img": [
+   {
+    "file": "dinh-lang-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/dinh-lang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-dinh-lang-4e9e34e0.webp"
+   },
+   {
+    "file": "dinh-lang-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/dinh-lang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-dinh-lang-8352cbec.webp"
+   },
    {
     "file": "Fruticosus leaf.jpg",
     "lic": "CC BY-SA 3.0",
@@ -213,6 +231,33 @@ window.MEDIA={
  "vn-diep-ha-chau": {
   "img": [
    {
+    "file": "cho-de-rang-cua-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-cho-de-rang-cua/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-diep-ha-chau-bab4b862.webp"
+   },
+   {
+    "file": "cho-de-rang-cua-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-cho-de-rang-cua/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-diep-ha-chau-21868a19.webp"
+   },
+   {
+    "file": "cho-de-rang-cua-3.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-cho-de-rang-cua/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-diep-ha-chau-953ad5f0.webp"
+   },
+   {
     "file": "Diệp hạ châu.jpg",
     "lic": "CC BY-SA 3.0",
     "artist": "Bùi Thụy Đào Nguyên",
@@ -324,6 +369,24 @@ window.MEDIA={
  },
  "vn-la-lot": {
   "img": [
+   {
+    "file": "la-lot.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-la-lot-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-la-lot-a5288008.webp"
+   },
+   {
+    "file": "la-lot-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-la-lot-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-la-lot-174924a8.webp"
+   },
    {
     "file": "Lá lốt.jpg",
     "lic": "CC BY-SA 4.0",
@@ -538,6 +601,24 @@ window.MEDIA={
  "vn-co-muc": {
   "img": [
    {
+    "file": "co-nho-noi-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/co-nho-noi-cay-co-muc-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-co-muc-53bb81c3.webp"
+   },
+   {
+    "file": "co-nho-noi-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/co-nho-noi-cay-co-muc-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-co-muc-40ed62e9.webp"
+   },
+   {
     "file": "iNaturalist 184485891 photo 322042677",
     "lic": "CC BY-NC 4.0",
     "artist": "sucker69420 (iNaturalist)",
@@ -642,6 +723,24 @@ window.MEDIA={
  "vn-tia-to": {
   "img": [
    {
+    "file": "tia-to.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-tia-to-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-tia-to-cd90ebbe.webp"
+   },
+   {
+    "file": "tia-to-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-tia-to-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-tia-to-9b901ced.webp"
+   },
+   {
     "file": "iNaturalist 333517078 photo 605514874",
     "lic": "CC BY-NC 4.0",
     "artist": "vsyrop (iNaturalist)",
@@ -743,6 +842,15 @@ window.MEDIA={
  "vn-ngai-cuu": {
   "img": [
    {
+    "file": "ngai-cuu-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-ngai-cuu/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-ngai-cuu-4397451f.webp"
+   },
+   {
     "file": "iNaturalist 22509775 photo 34874000",
     "lic": "CC BY-NC 4.0",
     "artist": "Luan Mai Sy (iNaturalist)",
@@ -819,6 +927,15 @@ window.MEDIA={
  },
  "vn-nghe-vang": {
   "img": [
+   {
+    "file": "nghe-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/nghe-khuong-hoang-uat-kim-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-nghe-vang-5b420b71.webp"
+   },
    {
     "file": "Curcuma longa roots.jpg",
     "lic": "CC BY-SA 3.0",
@@ -899,6 +1016,15 @@ window.MEDIA={
  },
  "vn-sa": {
   "img": [
+   {
+    "file": "sa-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-sa-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-sa-fc8e9752.webp"
+   },
    {
     "file": "iNaturalist 277260901 photo 497860269",
     "lic": "CC BY-NC 4.0",
@@ -988,6 +1114,24 @@ window.MEDIA={
  "vn-lac-tien": {
   "img": [
    {
+    "file": "cay-lac-tien-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-lac-tien-chum-bao-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-lac-tien-924da5fc.webp"
+   },
+   {
+    "file": "cay-lac-tien-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-lac-tien-chum-bao-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-lac-tien-c9d3a8a4.webp"
+   },
+   {
     "file": "iNaturalist 141449509 photo 242330541",
     "lic": "CC BY-NC 4.0",
     "artist": "onidiras-iNaturalist (iNaturalist)",
@@ -1073,6 +1217,24 @@ window.MEDIA={
  "vn-trinh-nu-hoang-cung": {
   "img": [
    {
+    "file": "trinh-nu-hoang-cung-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-trinh-nu-hoang-cung-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-trinh-nu-hoang-cung-ea0975e5.webp"
+   },
+   {
+    "file": "trinh-nu-hoang-cung.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-trinh-nu-hoang-cung-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-trinh-nu-hoang-cung-63731ee5.webp"
+   },
+   {
     "file": "Crinum latifolium (1).jpg",
     "lic": "CC BY-SA 2.0",
     "artist": "Dinesh Valke from Thane, India",
@@ -1147,6 +1309,24 @@ window.MEDIA={
  },
  "vn-la-mo": {
   "img": [
+   {
+    "file": "mo-tam-the-1.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/mo-tam-the-day-mo-long-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-la-mo-4c367768.webp"
+   },
+   {
+    "file": "mo-tam-the-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/mo-tam-the-day-mo-long-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-la-mo-48960f5f.webp"
+   },
    {
     "file": "Lá mơ lông.jpg",
     "lic": "CC BY-SA 3.0",
@@ -1247,6 +1427,24 @@ window.MEDIA={
    }
   ],
   "img": [
+   {
+    "file": "ca-gai-leo.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-ca-gai-leo-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-ca-gai-leo-61adefd2.webp"
+   },
+   {
+    "file": "ca-gai-leo-2.jpg",
+    "lic": "dùng kèm ghi nguồn",
+    "artist": "VNRAS.COM",
+    "page": "https://vnras.com/cay-ca-gai-leo-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+    "src": "vnras",
+    "f": "img/g/vn-ca-gai-leo-7f52184b.webp"
+   },
    {
     "file": "iNaturalist 27813411 photo 43314631",
     "lic": "CC BY-NC 4.0",
