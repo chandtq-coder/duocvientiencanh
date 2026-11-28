@@ -201,9 +201,51 @@ function loadExt(id){
     if(!x||pathKey()!==id)return;
     ["grow","sci","folk","use","avoid"].forEach(function(k){
       var box=app.querySelector('.ext[data-ext="'+k+'"]');if(!box||!x[k])return;
-      box.innerHTML=x[k].map(function(p){return '<h3>'+esc(p[0])+'</h3><p>'+esc(p[1])+'</p>';}).join("");
+      box.innerHTML=x[k].map(function(p){return '<h3>'+esc(p[0])+'</h3>'+String(p[1]).split(/\n+/).filter(Boolean).map(function(t){return '<p>'+esc(t)+'</p>';}).join("");}).join("");
     });
+    var rb=app.querySelector("#refs"),refs=(x.refs||[]).filter(function(r){return /^https?:\/\//i.test(r[1]);});
+    if(rb&&refs.length)rb.innerHTML='<section class="s in refs"><h2><span aria-hidden="true">源</span>Nguồn đã tra cứu</h2><ul>'+refs.map(function(r){return '<li><a href="'+esc(r[1])+'" target="_blank" rel="noopener noreferrer">'+esc(r[0])+'</a></li>';}).join("")+'</ul></section>';
   }).catch(function(){});
+}
+
+/* bộ ảnh và video của từng cây (data/media_vn.js) */
+var MEDIA=window.MEDIA||{};
+function credit(g){return 'Ảnh: '+esc(g.artist||"Wikimedia Commons")+' · '+esc(g.lic)+' · <a href="'+esc(g.page)+'" target="_blank" rel="noopener">nguồn</a>';}
+function galleryHTML(h){
+  var g=(MEDIA[h.id]||{}).img||[];if(!g.length)return "";
+  return '<section class="s media"><h2><span aria-hidden="true">圖</span>Hình ảnh ('+g.length+')</h2><ul class="gal">'+g.map(function(x,i){
+    return '<li><figure><button type="button" data-zoom="'+i+'" aria-label="Phóng to ảnh '+(i+1)+' của '+esc(h.vi)+'"><img src="'+BASE+esc(x.f)+'" alt="'+esc(h.vi+" – ảnh "+(i+1))+'" loading="lazy" decoding="async"></button><figcaption>'+credit(x)+'</figcaption></figure></li>';}).join("")+'</ul></section>';
+}
+function videoHTML(h){
+  if(h.sec!=="vn")return "";
+  var v=(MEDIA[h.id]||{}).vid||[],q="https://www.youtube.com/results?search_query="+encodeURIComponent("cây "+h.vi+" cây thuốc");
+  return '<section class="s media"><h2><span aria-hidden="true">影</span>Video</h2>'+(v.length?'<ul class="vids">'+v.map(function(x){
+    var url="https://www.youtube.com/watch?v="+encodeURIComponent(x.v);
+    return '<li><div class="vbox"><button type="button" data-video="'+esc(x.v)+'" data-title="'+esc(x.title)+'"><span class="play" aria-hidden="true">▶</span><span>Phát video</span></button></div><p class="vt">'+esc(x.title)+'</p><p class="vc">Kênh: '+esc(x.channel)+' · <a href="'+url+'" target="_blank" rel="noopener">Mở trên YouTube</a></p>'+(x.note?'<p class="vn-note">'+esc(x.note)+'</p>':'')+'</li>';}).join("")+'</ul>':'<p>Chưa chọn được video đáng tin cậy cho cây này.</p>')+
+   '<p class="vfoot"><a href="'+q+'" target="_blank" rel="noopener">Tìm thêm trên YouTube →</a><br><small>Video do bên thứ ba thực hiện, cần mạng để xem; chỉ kết nối YouTube khi bạn bấm phát. Nội dung video không thay lời khuyên của thầy thuốc.</small></p></section>';
+}
+function playVideo(btn){
+  stopSay();
+  var f=document.createElement("iframe");
+  f.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(btn.dataset.video)+"?autoplay=1&rel=0";
+  f.title=btn.dataset.title;f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;
+  f.referrerPolicy="strict-origin-when-cross-origin";
+  btn.parentNode.replaceChild(f,btn);
+}
+function zoom(id,i){
+  var g=(MEDIA[id]||{}).img||[];if(!g.length)return;
+  var d=document.getElementById("lb");
+  if(!d){
+    d=document.createElement("dialog");d.id="lb";document.body.appendChild(d);
+    d.addEventListener("click",function(e){
+      var b=e.target.closest("button");
+      if(e.target===d||(b&&b.dataset.lb==="x"))d.close();else if(b)d.step(Number(b.dataset.lb));
+    });
+    d.addEventListener("keydown",function(e){if(e.key==="ArrowLeft")d.step(-1);else if(e.key==="ArrowRight")d.step(1);});
+  }
+  function paint(){var x=g[i];d.innerHTML='<img src="'+BASE+esc(x.f)+'" alt="Ảnh '+(i+1)+'"><p>'+(i+1)+'/'+g.length+' · '+credit(x)+'</p><div><button type="button" data-lb="-1" aria-label="Ảnh trước">‹</button><button type="button" data-lb="x" aria-label="Đóng">Đóng</button><button type="button" data-lb="1" aria-label="Ảnh sau">›</button></div>';}
+  d.step=function(k){i=(i+k+g.length)%g.length;paint();d.querySelector('[data-lb="'+k+'"]').focus();};
+  paint();if(!d.open)d.showModal();
 }
 
 function renderDetail(id){
@@ -243,11 +285,13 @@ function renderDetail(id){
    '<div><dt>Nguồn cổ</dt><dd>'+esc(h.src)+'</dd></div>'+
    '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>')+
    (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><div class="sayrow">'+sayBtn(h.kinh,"Đọc cổ thư")+'</div><p class="z" lang="zh-Hant">'+rubyKinh(h)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
+   galleryHTML(h)+videoHTML(h)+
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
    sec("科","Công dụng theo khoa học hiện đại",h.sci,"","sci")+
    sec("民","Công dụng dân gian &amp; y học cổ truyền".replace("&amp;","&"),h.folk,"","folk")+
    sec("用","Cách dùng",h.use+(h.dose?" Liều tham khảo: "+h.dose+".":""),"","use")+
    sec("慎","Kiêng kỵ &amp; thận trọng".replace("&amp;","&"),h.avoid,"warn","avoid")+
+   '<div id="refs"></div>'+
    '<div class="pager"><a href="'+BASE+p.id+'"><small>← Trước</small>'+esc(p.vi)+' '+esc(p.t)+'</a><a href="'+BASE+n.id+'"><small>Sau →</small>'+esc(n.vi)+' '+esc(n.t)+'</a></div>';
   window.scrollTo({top:0,behavior:"instant"});enter();reveal(app);if(window.TTD_chime)TTD_chime();loadExt(h.id);
 }
@@ -291,6 +335,7 @@ function pathKey(){
 }
 function route(){
   stopSay();
+  var lb=document.getElementById("lb");if(lb&&lb.open)lb.close();
   var k=pathKey();
   document.querySelectorAll("[data-nav]").forEach(function(a){a.classList.toggle("on",(a.dataset.nav==="about")===(k==="gioi-thieu"));});
   if(byId[k])renderDetail(k);
@@ -323,6 +368,8 @@ app.addEventListener("change",function(e){if(e.target.id==="sort"){st.sort=e.tar
 app.addEventListener("click",function(e){
   var t=e.target.closest("button"); if(!t)return;
   if(t.dataset.say){toggleSay(t);return;}
+  if(t.dataset.video){playVideo(t);return;}
+  if(t.dataset.zoom){zoom(pathKey(),Number(t.dataset.zoom));return;}
   if(t.id==="clr"){st.q="";saveSt();renderList();document.getElementById("q").focus();return;}
   if(t.dataset.g){st.g=t.dataset.g;st.fav=false;st.tox=false;saveSt();renderList();return;}
   if(t.dataset.toxf){st.tox=!st.tox;if(st.tox){st.g="all";st.fav=false;}saveSt();renderList();return;}

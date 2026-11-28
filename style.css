@@ -479,3 +479,27 @@ ruby rt{font:500 .5em/1.2 var(--sans);letter-spacing:0;color:var(--lotus);-webki
 .sectabs a{text-decoration:none}
 .sectabs a[aria-current="page"]{background:var(--jade2);border-color:var(--jade2);color:var(--bg)}
 .twin{margin:12px 0 0;font-size:14px}
+
+/* bộ ảnh, video, nguồn tra cứu */
+.gal,.vids{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}
+.gal{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+.gal figure{margin:0}
+.gal button{display:block;width:100%;aspect-ratio:1;padding:0;border:1px solid var(--edge);border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--glass2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.gal button:hover img{transform:scale(1.06)}
+.gal figcaption{font-size:11px;line-height:1.35;color:var(--mut);margin-top:4px;overflow-wrap:anywhere}
+.vids{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.vbox{aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#10231d}
+.vbox iframe{width:100%;height:100%;border:0}
+.vbox button{width:100%;height:100%;border:0;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#1f6b54,#10231d);color:#fff;font:700 15px var(--sans)}
+.vbox .play{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:var(--red);font-size:22px;padding-left:4px}
+.s .vids p{margin:6px 0 0}
+.s .vids .vt{font-weight:700;line-height:1.4}
+.s .vids .vc,.s .vids .vn-note{font-size:13px;color:var(--mut)}
+.refs ul{margin:8px 0 0;padding-left:20px}
+.refs li{margin:6px 0;overflow-wrap:anywhere}
+#lb{border:0;padding:12px;border-radius:18px;background:var(--bg);color:var(--ink);max-width:min(96vw,960px);text-align:center}
+#lb::backdrop{background:rgba(0,0,0,.78)}
+#lb img{display:block;margin:0 auto;max-width:100%;max-height:72vh;border-radius:12px}
+#lb p{font-size:12px;margin:8px 0;overflow-wrap:anywhere}
+#lb button{margin:0 6px;min-width:56px;min-height:40px;border-radius:999px;border:1px solid var(--edge);background:var(--glass2);color:var(--ink);font:700 18px var(--sans);cursor:pointer}
