@@ -95,7 +95,7 @@ function filtered(){
 function binom(s){return String(s||"").split(/\s+/).slice(0,2).join(" ");}
 function cardHTML(h){
   return '<li class="card"><a href="'+BASE+h.id+'"><div class="ph">'+img(h)+'<span class="gi" title="'+esc(GNAME[h.g]||"")+'">'+(GICON[h.g]||"🌿")+'</span>'+(h.t?'<span class="zhov han">'+esc(h.t)+'</span>':'')+'</div><div class="tx">'+
-   '<div class="py">'+(h.sec==="vn"?'<i>'+esc(binom(h.la))+'</i>':esc(h.py))+'</div><div class="vi">'+esc(h.vi)+'</div>'+(h.s!==h.t?'<div class="alt han">'+esc(h.s)+'</div>':'')+toxBadge(h.id)+'</div></a>'+
+   '<div class="py">'+(h.sec==="vn"?'<i>'+esc(binom(h.la))+'</i>':esc(h.py))+'</div><div class="vi">'+esc(h.vi)+'</div>'+(h.sec==="vn"?(h.t?'<div class="alt"><span class="han">'+esc(h.t)+'</span> · '+esc(h.py)+'</div>':''):(h.s!==h.t?'<div class="alt han">'+esc(h.s)+'</div>':''))+toxBadge(h.id)+'</div></a>'+
    '<button class="fav" data-fav="'+h.id+'" aria-pressed="'+(!!favs[h.id])+'" aria-label="Yêu thích '+esc(h.vi)+'">'+(favs[h.id]?"♥":"♡")+'</button></li>';
 }
 
@@ -210,7 +210,7 @@ function loadExt(id){
 
 /* bộ ảnh và video của từng cây (data/media_vn.js) */
 var MEDIA=window.MEDIA||{};
-function credit(g){return 'Ảnh: '+esc(g.artist||"Wikimedia Commons")+' · '+esc(g.lic)+' · <a href="'+esc(g.page)+'" target="_blank" rel="noopener">nguồn</a>';}
+function credit(g){return 'Ảnh: '+esc(g.artist||"Wikimedia Commons")+' · '+esc(g.lic)+' · <a href="'+esc(g.page)+'" target="_blank" rel="noopener">nguồn</a>'+(g.note?'<br>'+esc(g.note):'');}
 function galleryHTML(h){
   var g=(MEDIA[h.id]||{}).img||[];if(!g.length)return "";
   return '<section class="s media"><h2><span aria-hidden="true">圖</span>Hình ảnh ('+g.length+')</h2><ul class="gal">'+g.map(function(x,i){
@@ -314,7 +314,7 @@ function renderAbout(){
   '<tr><th>Vị (味)</th><td>Cay, ngọt, chua, đắng, mặn (+ nhạt, chát); mỗi vị gắn với một kiểu tác dụng (cay: tán, ngọt: bổ…).</td></tr>'+
   '<tr><th>Quy kinh (歸經)</th><td>Các tạng phủ/đường kinh mà vị thuốc ‘hướng tới’ trong lý luận Trung y.</td></tr></table>'+
   '<h2>Miễn trừ trách nhiệm</h2><p>Thông tin chỉ phục vụ học tập và tham khảo văn hóa – dược học; <b>không phải lời khuyên y tế</b>. Dược liệu có thể tương tác với thuốc, gây dị ứng, có độc hoặc không an toàn khi mang thai/cho con bú. Hãy hỏi thầy thuốc hoặc dược sĩ có chuyên môn trước khi dùng. Tuyệt đối không tự điều trị bệnh nặng (sốt rét, ung thư, tim mạch, đái tháo đường…) bằng dược liệu thay cho điều trị y khoa.</p>'+
-  '<h2>Nguồn ảnh &amp; giấy phép</h2><p class="cred">Toàn bộ ảnh lấy từ Wikimedia Commons (giấy phép Creative Commons hoặc phạm vi công cộng), đã thu nhỏ và nén WebP. Vui lòng giữ ghi công khi sử dụng lại. Với Hoàng liên và Trạch tả, ảnh là loài cùng chi (xem chú thích dưới ảnh).</p><ul class="cred">'+rows+'</ul>'+
+  '<h2>Nguồn ảnh &amp; giấy phép</h2><p class="cred">Ảnh lấy từ Wikimedia Commons và iNaturalist (giấy phép Creative Commons hoặc phạm vi công cộng; một số ảnh iNaturalist chỉ cho dùng phi thương mại – NC), đã thu nhỏ và nén WebP. Vui lòng giữ ghi công khi sử dụng lại. Với Hoàng liên và Trạch tả, ảnh là loài cùng chi (xem chú thích dưới ảnh).</p><ul class="cred">'+rows+'</ul>'+
   '<p><a class="btn" href="'+BASE+'">← Về tra cứu</a></p></div>';
   window.scrollTo({top:0,behavior:"instant"});enter();
 }

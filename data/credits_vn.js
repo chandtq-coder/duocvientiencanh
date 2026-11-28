@@ -1,10 +1,31 @@
 window.CREDITS=Object.assign(window.CREDITS||{},{
- "vn-dinh-lang": {
-  "file": "Fiederaralie (Polyscias fruticosa) Nahaufnahme.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Myrmux",
-  "page": "https://commons.wikimedia.org/wiki/File:Fiederaralie_(Polyscias_fruticosa)_Nahaufnahme.jpg",
+ "vn-la-mo": {
+  "file": "Lá mơ lông.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Bùi Thụy Đào Nguyên",
+  "page": "https://commons.wikimedia.org/wiki/File:L%C3%A1_m%C6%A1_l%C3%B4ng.jpg",
   "note": ""
+ },
+ "vn-dinh-lang": {
+  "file": "Fruticosus leaf.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "DXLINH",
+  "page": "https://commons.wikimedia.org/wiki/File:Fruticosus_leaf.jpg",
+  "note": ""
+ },
+ "vn-ca-gai-leo": {
+  "file": "iNaturalist 27813411 photo 43314631",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Luan Mai Sy (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/27813411",
+  "note": "Chụp tại Việt Nam"
+ },
+ "vn-xa-den": {
+  "file": "Celastrus hindsii kz01.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Krzysztof Ziarnek, Kenraiz",
+  "page": "https://commons.wikimedia.org/wiki/File:Celastrus_hindsii_kz01.jpg",
+  "note": "Celastrus hindsii"
  },
  "vn-che-day": {
   "file": "Ampelopsis cantoniensis var leeoides06.jpg",
@@ -14,10 +35,10 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": ""
  },
  "vn-diep-ha-chau": {
-  "file": "Gardenology.org-IMG 8037 qsbg11mar.jpg",
+  "file": "Diệp hạ châu.jpg",
   "lic": "CC BY-SA 3.0",
-  "artist": "Raffi Kojian",
-  "page": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_8037_qsbg11mar.jpg",
+  "artist": "Bùi Thụy Đào Nguyên",
+  "page": "https://commons.wikimedia.org/wiki/File:Di%E1%BB%87p_h%E1%BA%A1_ch%C3%A2u.jpg",
   "note": ""
  },
  "vn-la-lot": {
@@ -28,32 +49,32 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": ""
  },
  "vn-rau-ma": {
-  "file": "Centella asiatica 04.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Md. Siddiq Hasan",
-  "page": "https://commons.wikimedia.org/wiki/File:Centella_asiatica_04.jpg",
-  "note": ""
+  "file": "iNaturalist 265794988 photo 477485299",
+  "lic": "CC BY-NC 4.0",
+  "artist": "yossarianc (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/265794988",
+  "note": "Chụp tại Việt Nam"
  },
  "vn-co-muc": {
-  "file": "Eclipta prostrata (Asteraceae) 02.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Filo gèn'",
-  "page": "https://commons.wikimedia.org/wiki/File:Eclipta_prostrata_(Asteraceae)_02.jpg",
-  "note": ""
+  "file": "iNaturalist 184485891 photo 322042677",
+  "lic": "CC BY-NC 4.0",
+  "artist": "sucker69420 (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/184485891",
+  "note": "Chụp tại Việt Nam"
  },
  "vn-tia-to": {
-  "file": "Shiso (Perilla frutescens) in Athens on June 12, 2023.jpg",
-  "lic": "CC BY-SA 2.0",
-  "artist": "George E. Koronaios",
-  "page": "https://commons.wikimedia.org/wiki/File:Shiso_(Perilla_frutescens)_in_Athens_on_June_12,_2023.jpg",
-  "note": ""
+  "file": "iNaturalist 333517078 photo 605514874",
+  "lic": "CC BY-NC 4.0",
+  "artist": "vsyrop (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/333517078",
+  "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
  },
  "vn-ngai-cuu": {
-  "file": "Artemisia vulgaris SCA-181108.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "R.A.Nonenmacher",
-  "page": "https://commons.wikimedia.org/wiki/File:Artemisia_vulgaris_SCA-181108.jpg",
-  "note": ""
+  "file": "iNaturalist 22509775 photo 34874000",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Luan Mai Sy (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/22509775",
+  "note": "Chụp tại Việt Nam · Artemisia vulgaris · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
  },
  "vn-nghe-vang": {
   "file": "Curcuma longa roots.jpg",
@@ -63,38 +84,24 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": ""
  },
  "vn-sa": {
-  "file": "Tanglad (lemongrass, Cymbopogon citratus) - Philippines.jpg",
-  "lic": "CC0",
-  "artist": "Obsidian Soul",
-  "page": "https://commons.wikimedia.org/wiki/File:Tanglad_(lemongrass,_Cymbopogon_citratus)_-_Philippines.jpg",
-  "note": ""
+  "file": "iNaturalist 277260901 photo 497860269",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Dmytro Kobzar (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/277260901",
+  "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
  },
  "vn-lac-tien": {
-  "file": "Passiflora foetida WLB IMG 4713.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Sandipoutsider",
-  "page": "https://commons.wikimedia.org/wiki/File:Passiflora_foetida_WLB_IMG_4713.jpg",
-  "note": ""
+  "file": "iNaturalist 141449509 photo 242330541",
+  "lic": "CC BY-NC 4.0",
+  "artist": "onidiras-iNaturalist (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/141449509",
+  "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
  },
  "vn-trinh-nu-hoang-cung": {
   "file": "Crinum latifolium (1).jpg",
   "lic": "CC BY-SA 2.0",
   "artist": "Dinesh Valke from Thane, India",
   "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium_(1).jpg",
-  "note": ""
- },
- "vn-la-mo": {
-  "file": "Starr 001101-0044 Paederia foetida.jpg",
-  "lic": "CC BY 3.0",
-  "artist": "Forest & Kim Starr",
-  "page": "https://commons.wikimedia.org/wiki/File:Starr_001101-0044_Paederia_foetida.jpg",
-  "note": ""
- },
- "vn-xa-den": {
-  "file": "Celastrus hindsii kz01.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Krzysztof Ziarnek, Kenraiz",
-  "page": "https://commons.wikimedia.org/wiki/File:Celastrus_hindsii_kz01.jpg",
   "note": ""
  }
 });
