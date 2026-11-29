@@ -3883,7 +3883,41 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-do-trong-7fe649ca.webp"
    }
   ],
-  "vid": []
+  "vid": [],
+  "look": {
+   "title": "Dễ nhầm: cây “đỗ trọng” cảnh (san hô) — CÓ ĐỘC",
+   "text": [
+    "Nhiều nơi bán cây cảnh tên ‘đỗ trọng’ hay ‘san hô’, còn gọi dầu lai lá xẻ, dầu mè đỏ. Đó là cây Jatropha multifida L., họ Thầu dầu, hoàn toàn khác vị đỗ trọng làm thuốc (Eucommia ulmoides Oliv., họ Đỗ trọng).",
+    "Cách phân biệt: cây san hô là cây bụi thân mọng, có nhựa mủ, lá xẻ sâu hình chân vịt thành nhiều thùy hẹp, hoa đỏ tươi thành cụm giống nhánh san hô, quả tròn ba cạnh. Đỗ trọng làm thuốc là cây gỗ, lá nguyên hình trứng mép răng cưa, xé lá thấy sợi tơ trắng; vị thuốc là vỏ thân dẹt, bẻ ra cũng có tơ trắng.",
+    "Cây san hô có độc, nhất là quả và hạt: ăn phải gây nôn, đau bụng, tiêu chảy, trẻ em dễ bị. Không dùng vỏ, lá, rễ, hạt cây này thay đỗ trọng. Nếu đã ăn phải, đến cơ sở y tế ngay và mang theo mẫu cây."
+   ],
+   "img": [
+    {
+     "f": "img/g/look-do-trong-san-ho-a86ac265.webp",
+     "file": "iNaturalist 134840659 photo 229907863",
+     "lic": "CC BY-NC 4.0",
+     "artist": "Kin Kỳ Ơii (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/134840659",
+     "note": "KHÔNG PHẢI đỗ trọng làm thuốc · Jatropha multifida · Cụm hoa đỏ như san hô · chụp tại Việt Nam"
+    },
+    {
+     "f": "img/g/look-do-trong-san-ho-e83f801c.webp",
+     "file": "iNaturalist 236411577 photo 420587347",
+     "lic": "CC BY-NC 4.0",
+     "artist": "nguyenvanho (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/236411577",
+     "note": "KHÔNG PHẢI đỗ trọng làm thuốc · Jatropha multifida · Quả non · chụp tại Việt Nam"
+    },
+    {
+     "f": "img/g/look-do-trong-san-ho-986267dc.webp",
+     "file": "iNaturalist 236411577 photo 420587317",
+     "lic": "CC BY-NC 4.0",
+     "artist": "nguyenvanho (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/236411577",
+     "note": "KHÔNG PHẢI đỗ trọng làm thuốc · Jatropha multifida · Cả cây, lá xẻ chân vịt · chụp tại Việt Nam"
+    }
+   ]
+  }
  },
  "vn-cot-khi-cu": {
   "img": [

@@ -263,6 +263,13 @@ function dosesHTML(h){
   return '<div class="doses"><h3>Liều dùng theo nguồn</h3>'+(h.tox&&h.tox.lv==="doc"?'<p class="doses-warn"><b>Vị có độc:</b> các mức ghi dưới đây chỉ là tư liệu tham khảo, không tự dùng.</p>':'')+'<ul>'+h.doses.map(function(d){return '<li><b>'+esc(d[0])+':</b> '+esc(d[1])+'</li>';}).join("")+'</ul></div>';
 }
 
+/* cây dễ nhầm: cảnh báo kèm ảnh so sánh (MEDIA[id].look) */
+function lookHTML(h){
+  var k=(MEDIA[h.id]||{}).look;if(!k)return "";
+  return '<section class="s warn look"><h2><span aria-hidden="true">辨</span>'+esc(k.title)+'</h2>'+k.text.map(function(t){return '<p>'+esc(t)+'</p>';}).join("")+
+   '<ul class="gal">'+k.img.map(function(x){return '<li><figure><a href="'+BASE+esc(x.f)+'" target="_blank" rel="noopener"><img src="'+BASE+esc(x.f)+'" alt="'+esc(x.note)+'" loading="lazy" decoding="async"></a><figcaption>'+credit(x)+'</figcaption></figure></li>';}).join("")+'</ul></section>';
+}
+
 function renderDetail(id){
   var h=byId[id]; if(!h){history.replaceState(null,"",BASE);renderHome();return;}
   cur=h.sec;st=STS[cur];
@@ -300,7 +307,7 @@ function renderDetail(id){
    '<div><dt>Nguồn cổ</dt><dd>'+esc(h.src)+'</dd></div>'+
    '<div><dt>Đối chiếu Dược điển</dt><dd>'+(UNV[h.id]?'<span class="vf vf-no">⚠ Chưa đối chiếu được</span> '+esc(UNV[h.id])+'<br><small>Nguồn tham khảo: '+refSrc(h)+'.</small>':'<span class="vf vf-ok">✔ Đã đối chiếu Dược điển TQ 2020</span> (tính, vị, quy kinh, liều, loài gốc)'+(FIX[h.id]?'<br><small>Đã chỉnh theo đối chiếu: '+esc(FIX[h.id])+'.</small>':''))+'</dd></div></dl>')+
    (h.kinh?'<div class="kinh"><div class="lbl">Trích cổ thư · 《神農本草經》</div><div class="sayrow">'+sayBtn(h.kinh,"Đọc cổ thư")+'</div><p class="z" lang="zh-Hant">'+rubyKinh(h)+'</p><p class="v">'+esc(h.kv)+'</p><p class="note">Trích theo bản lưu hành phổ biến; các bản chép có dị bản chữ. Bản dịch tiếng Việt chỉ mang tính tham khảo.</p></div>':'')+
-   dtlHTML(h)+galleryHTML(h)+videoHTML(h)+
+   lookHTML(h)+dtlHTML(h)+galleryHTML(h)+videoHTML(h)+
    sec("生","Sinh trưởng &amp; thu hái".replace("&amp;","&"),h.grow,"","grow")+
    sec("科","Công dụng theo khoa học hiện đại",h.sci,"","sci")+
    sec("民","Công dụng dân gian &amp; y học cổ truyền".replace("&amp;","&"),h.folk,"","folk")+

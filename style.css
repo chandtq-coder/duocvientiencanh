@@ -518,3 +518,6 @@ ruby rt{font:500 .5em/1.2 var(--sans);letter-spacing:0;color:var(--lotus);-webki
 .doses li{margin:6px 0;line-height:1.55}
 
 .doses .doses-warn{margin:0 0 8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--red) 14%,transparent)}
+
+.look{border:2px solid color-mix(in srgb,var(--red) 60%,transparent)}
+.look .gal figure>a{display:block;aspect-ratio:1;border-radius:14px;overflow:hidden;border:1px solid var(--edge)}
