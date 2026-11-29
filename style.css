@@ -516,3 +516,5 @@ ruby rt{font:500 .5em/1.2 var(--sans);letter-spacing:0;color:var(--lotus);-webki
 .doses h3{margin:0 0 6px;font-size:16px;color:var(--jade2)}
 .doses ul{margin:0;padding-left:18px}
 .doses li{margin:6px 0;line-height:1.55}
+
+.doses .doses-warn{margin:0 0 8px;padding:8px 10px;border-radius:10px;background:color-mix(in srgb,var(--red) 14%,transparent)}

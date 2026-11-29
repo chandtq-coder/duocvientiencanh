@@ -260,7 +260,7 @@ function dtlHTML(h){
 
 /* liều dùng ghi theo từng nguồn */
 function dosesHTML(h){
-  return '<div class="doses"><h3>Liều dùng theo nguồn</h3><ul>'+h.doses.map(function(d){return '<li><b>'+esc(d[0])+':</b> '+esc(d[1])+'</li>';}).join("")+'</ul></div>';
+  return '<div class="doses"><h3>Liều dùng theo nguồn</h3>'+(h.tox&&h.tox.lv==="doc"?'<p class="doses-warn"><b>Vị có độc:</b> các mức ghi dưới đây chỉ là tư liệu tham khảo, không tự dùng.</p>':'')+'<ul>'+h.doses.map(function(d){return '<li><b>'+esc(d[0])+':</b> '+esc(d[1])+'</li>';}).join("")+'</ul></div>';
 }
 
 function renderDetail(id){
