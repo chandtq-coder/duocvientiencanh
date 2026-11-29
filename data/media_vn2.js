@@ -1120,14 +1120,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-sa-nhan": {
   "img": [
    {
-    "file": "Sa nhân (Amomum villosum).JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Hungda",
-    "page": "https://commons.wikimedia.org/wiki/File:Sa_nh%C3%A2n_(Amomum_villosum).JPG",
-    "note": "",
-    "f": "img/g/vn-sa-nhan-d26e6a4c.webp"
-   },
-   {
     "file": "Amomum villosum - Hong Kong Botanical Garden - IMG 9580.JPG",
     "lic": "Public domain",
     "artist": "Daderot",
@@ -2292,14 +2284,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-oi": {
   "img": [
    {
-    "file": "iNaturalist 181495764 photo 316282107",
-    "lic": "CC BY-NC 4.0",
-    "artist": "johneric (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/181495764",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-oi-f3363f94.webp"
-   },
-   {
     "file": "oi-2.jpg",
     "lic": "dùng kèm ghi nguồn",
     "artist": "VNRAS.COM",
@@ -2347,14 +2331,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/165438962",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-oi-377621d4.webp"
-   },
-   {
-    "file": "iNaturalist 330594104 photo 599518286",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Kal Ivanov (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/330594104",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-oi-c443c64f.webp"
    },
    {
     "file": "iNaturalist 236881117 photo 421496997",
@@ -3398,20 +3374,28 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-chanh": {
   "img": [
    {
-    "file": "Lime - whole and halved.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Ivar Leidus",
-    "page": "https://commons.wikimedia.org/wiki/File:Lime_-_whole_and_halved.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-chanh-ae0c0093.webp"
+    "file": "iNaturalist 277290373 photo 497913231",
+    "lic": "CC BY-NC 4.0",
+    "artist": "Khang Huỳnh (iNaturalist)",
+    "page": "https://www.inaturalist.org/observations/277290373",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "f": "img/g/vn-chanh-a965ea92.webp"
    },
    {
-    "file": "Lemon tree flower in Vietnam.jpg",
-    "lic": "CC BY-SA 3.0",
-    "artist": "DXLINH",
-    "page": "https://commons.wikimedia.org/wiki/File:Lemon_tree_flower_in_Vietnam.jpg",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-chanh-d1358148.webp"
+    "file": "iNaturalist 126898610 photo 215367957",
+    "lic": "CC BY-NC 4.0",
+    "artist": "sucker69420 (iNaturalist)",
+    "page": "https://www.inaturalist.org/observations/126898610",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "f": "img/g/vn-chanh-d281a343.webp"
+   },
+   {
+    "file": "iNaturalist 57299624 photo 91384920",
+    "lic": "CC BY-NC 4.0",
+    "artist": "Scarlet Phan (iNaturalist)",
+    "page": "https://www.inaturalist.org/observations/57299624",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "f": "img/g/vn-chanh-5b71cb79.webp"
    },
    {
     "file": "iNaturalist 253690643 photo 454293729",

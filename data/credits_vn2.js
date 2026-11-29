@@ -113,10 +113,10 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": ""
  },
  "vn-sa-nhan": {
-  "file": "Sa nhân (Amomum villosum).JPG",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Hungda",
-  "page": "https://commons.wikimedia.org/wiki/File:Sa_nh%C3%A2n_(Amomum_villosum).JPG",
+  "file": "Amomum villosum - Hong Kong Botanical Garden - IMG 9580.JPG",
+  "lic": "Public domain",
+  "artist": "Daderot",
+  "page": "https://commons.wikimedia.org/wiki/File:Amomum_villosum_-_Hong_Kong_Botanical_Garden_-_IMG_9580.JPG",
   "note": ""
  },
  "vn-dai-hoi": {
@@ -246,11 +246,12 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-oi": {
-  "file": "iNaturalist 181495764 photo 316282107",
-  "lic": "CC BY-NC 4.0",
-  "artist": "johneric (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/181495764",
-  "note": "Chụp tại Việt Nam"
+  "file": "oi-2.jpg",
+  "lic": "dùng kèm ghi nguồn",
+  "artist": "VNRAS.COM",
+  "page": "https://vnras.com/cay-oi-cay-ui-phan-thach-luu-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
+  "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
+  "src": "vnras"
  },
  "vn-sim": {
   "file": "iNaturalist 50214614 photo 79739162",
@@ -351,11 +352,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam"
  },
  "vn-chanh": {
-  "file": "Lime - whole and halved.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Ivar Leidus",
-  "page": "https://commons.wikimedia.org/wiki/File:Lime_-_whole_and_halved.jpg",
-  "note": "tên loài chưa được xác nhận chắc chắn"
+  "file": "iNaturalist 277290373 photo 497913231",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Khang Huỳnh (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/277290373",
+  "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-quyt": {
   "file": "Satsuma mandarin2.jpg",
