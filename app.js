@@ -152,7 +152,7 @@ function refreshGrid(){
   reveal(document.getElementById("grid"));
 }
 
-/* Pinyin trên đầu chữ Hán (data/pinyin.js) và loa đọc tiếng Trung, tiếng Khmer bằng giọng có sẵn của thiết bị */
+/* Pinyin trên đầu chữ Hán (data/pinyin.js) và loa đọc tiếng Trung bằng giọng có sẵn của thiết bị; tiếng Khmer ưu tiên file đọc sẵn (data/audio_kh.js) */
 var PY=window.PY||{kinh:{}};
 var HANRUN=/[\u3400-\u9fff\u{20000}-\u{2ffff}]+/gu;
 function rubyRun(run,toks){return Array.from(run).map(function(c,i){return toks[i]?'<ruby>'+c+'<rt>'+esc(toks[i])+'</rt></ruby>':c;}).join("");}
@@ -161,10 +161,11 @@ function rubyKinh(h){
   return esc(h.kinh).replace(HANRUN,function(run){var n=Array.from(run).length,part=t.slice(i,i+n);i+=n;return rubyRun(run,part);});
 }
 var synth=("speechSynthesis" in window&&"SpeechSynthesisUtterance" in window)?window.speechSynthesis:null;
-var saying=null,sayQueue=[];
+var saying=null,sayQueue=[],player=null,CLIPS=window.AUDIO_KM||{};
 if(synth){synth.getVoices();}
-function sayBtn(text,label,lang){
-  return synth&&text?'<button type="button" class="say" data-lang="'+(lang||"zh-CN")+'" data-say="'+esc(text)+'" data-label="'+esc(label)+'" aria-pressed="false"><span aria-hidden="true">🔈</span> <span class="say-t">'+esc(label)+'</span></button>':"";
+function sayBtn(text,label,lang,clip){
+  clip=CLIPS[clip]?clip:"";
+  return (synth||clip)&&text?'<button type="button" class="say"'+(clip?' data-clip="'+esc(clip)+'"':'')+' data-lang="'+(lang||"zh-CN")+'" data-say="'+esc(text)+'" data-label="'+esc(label)+'" aria-pressed="false"><span aria-hidden="true">🔈</span> <span class="say-t">'+esc(label)+'</span></button>':"";
 }
 function paintSay(btn,on){
   btn.setAttribute("aria-pressed",String(on));
@@ -174,6 +175,7 @@ function paintSay(btn,on){
 function stopSay(){
   if(saying){paintSay(saying,false);saying=null;}
   sayQueue=[];if(synth)synth.cancel();
+  if(player){player.onended=null;player.pause();player=null;}
 }
 function findVoice(lang){
   var v=synth.getVoices(),m;
@@ -187,7 +189,14 @@ function sayNote(btn,msg){
   n.textContent=msg;
 }
 function toggleSay(btn){
-  var was=saying===btn;stopSay();if(was||!synth)return;
+  var was=saying===btn;stopSay();if(was)return;
+  if(btn.dataset.clip){ // file đọc sẵn: chạy trên mọi máy, kể cả khi ngoại tuyến
+    var a=player=new Audio(CLIPS[btn.dataset.clip]);saying=btn;paintSay(btn,true);
+    a.onended=function(){if(saying===btn){paintSay(btn,false);saying=null;player=null;}};
+    a.play().catch(function(){if(saying!==btn)return;stopSay();sayNote(btn,"Trình duyệt chưa phát được file đọc. Hãy bấm lại.");});
+    return;
+  }
+  if(!synth)return;
   var lang=btn.dataset.lang||"zh-CN",km=lang==="km-KH",z=findVoice(lang),NOVOICE=km
     ?"Máy hoặc trình duyệt này chưa có giọng đọc tiếng Khmer. Thử mở bằng Microsoft Edge (cần mạng), hoặc thêm giọng Khmer trong phần chuyển văn bản thành giọng nói trên điện thoại Android."
     :"Máy chưa có giọng đọc tiếng Trung. Hãy thêm giọng Chinese trong cài đặt giọng nói của thiết bị.";
@@ -292,7 +301,7 @@ function renderDetail(id){
    '<a class="back" href="'+BASE+SECS[cur].path+'">← '+SECS[cur].name+'</a>'+
    '<div class="hero"><span class="water han" aria-hidden="true">'+esc((h.t||h.vi).charAt(0))+'</span><figure><div class="frame">'+img(h)+'</div><figcaption>'+cap+'</figcaption></figure>'+
    '<div class="names"><h1>'+esc(h.vi)+'</h1><p class="al">'+esc(h.al)+'</p>'+
-   '<div class="sayrow">'+sayBtn(h.s,kh?"Đọc tên chữ Hán":"Đọc tên vị")+(kh?sayBtn(h.km,"Đọc tên Khmer","km-KH"):"")+'</div>'+
+   '<div class="sayrow">'+sayBtn(h.s,kh?"Đọc tên chữ Hán":"Đọc tên vị")+(kh?sayBtn(h.km,"Đọc tên Khmer","km-KH",h.id):"")+(CLIPS[h.id]?'<small class="say-note">Tiếng Khmer là giọng máy (Meta MMS, CC BY-NC 4.0), chưa được người nói tiếng Khmer kiểm tra.</small>':"")+'</div>'+
    (vn?'<dl class="four"><div class="vn"><dt>Tên Việt</dt><dd>'+esc(h.vi)+'</dd></div>'+
      (kh?'<div><dt>Tên Khmer</dt>'+(h.km?'<dd class="km" lang="km">'+esc(h.km)+'</dd>':'<dd><small>Chưa xác nhận được chữ Khmer</small></dd>')+'</div><div class="py"><dt>Phiên âm Khmer</dt><dd>'+esc(h.kmr)+'</dd></div>':'')+'<div class="py"><dt>Tên khoa học</dt><dd><i>'+esc(binom(h.la))+'</i></dd></div>'+
      (h.t?'<div><dt>Chữ Hán</dt><dd class="han">'+esc(h.t)+'</dd></div><div class="py"><dt>Pinyin 拼音</dt><dd>'+esc(h.py)+'</dd></div>':'')+'</dl>':
@@ -345,7 +354,7 @@ function renderAbout(){
   '<tr><th>Vị (味)</th><td>Cay, ngọt, chua, đắng, mặn (+ nhạt, chát); mỗi vị gắn với một kiểu tác dụng (cay: tán, ngọt: bổ…).</td></tr>'+
   '<tr><th>Quy kinh (歸經)</th><td>Các tạng phủ/đường kinh mà vị thuốc ‘hướng tới’ trong lý luận Trung y.</td></tr></table>'+
   '<h2>Miễn trừ trách nhiệm</h2><p>Thông tin chỉ phục vụ học tập và tham khảo văn hóa – dược học; <b>không phải lời khuyên y tế</b>. Dược liệu có thể tương tác với thuốc, gây dị ứng, có độc hoặc không an toàn khi mang thai/cho con bú. Hãy hỏi thầy thuốc hoặc dược sĩ có chuyên môn trước khi dùng. Tuyệt đối không tự điều trị bệnh nặng (sốt rét, ung thư, tim mạch, đái tháo đường…) bằng dược liệu thay cho điều trị y khoa.</p>'+
-  '<h2>Nguồn ảnh &amp; giấy phép</h2><p class="cred">Mục Thảo Dược Việt Nam tham khảo sách của GS.TS Đỗ Tất Lợi; một số ảnh lấy từ <a href="https://vnras.com/duoc-lieu/" target="_blank" rel="noopener">VNRAS.COM</a> (ghi nguồn dưới từng ảnh). Vườn Campuchia dùng thêm bài trên VNRAS.COM, PROSEA và các nguồn ghi cuối từng trang. Ảnh còn lại lấy từ Wikimedia Commons và iNaturalist (giấy phép Creative Commons hoặc phạm vi công cộng; một số ảnh iNaturalist chỉ cho dùng phi thương mại – NC), đã thu nhỏ và nén WebP. Vui lòng giữ ghi công khi sử dụng lại. Với Hoàng liên và Trạch tả, ảnh là loài cùng chi (xem chú thích dưới ảnh).</p><ul class="cred">'+rows+'</ul>'+
+  '<h2>Nguồn ảnh &amp; giấy phép</h2><p class="cred">Mục Thảo Dược Việt Nam tham khảo sách của GS.TS Đỗ Tất Lợi; một số ảnh lấy từ <a href="https://vnras.com/duoc-lieu/" target="_blank" rel="noopener">VNRAS.COM</a> (ghi nguồn dưới từng ảnh). Vườn Campuchia dùng thêm bài trên VNRAS.COM, PROSEA và các nguồn ghi cuối từng trang; tên Khmer được đọc bằng giọng máy <a href="https://huggingface.co/facebook/mms-tts-khm" target="_blank" rel="noopener">Meta MMS-TTS</a> (CC BY-NC 4.0). Ảnh còn lại lấy từ Wikimedia Commons và iNaturalist (giấy phép Creative Commons hoặc phạm vi công cộng; một số ảnh iNaturalist chỉ cho dùng phi thương mại – NC), đã thu nhỏ và nén WebP. Vui lòng giữ ghi công khi sử dụng lại. Với Hoàng liên và Trạch tả, ảnh là loài cùng chi (xem chú thích dưới ảnh).</p><ul class="cred">'+rows+'</ul>'+
   '<p><a class="btn" href="'+BASE+'">← Về tra cứu</a></p></div>';
   window.scrollTo({top:0,behavior:"instant"});enter();
 }
