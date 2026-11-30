@@ -152,7 +152,7 @@ function refreshGrid(){
   reveal(document.getElementById("grid"));
 }
 
-/* Pinyin trên đầu chữ Hán (data/pinyin.js) và loa đọc tiếng Trung bằng giọng có sẵn của thiết bị */
+/* Pinyin trên đầu chữ Hán (data/pinyin.js) và loa đọc tiếng Trung, tiếng Khmer bằng giọng có sẵn của thiết bị */
 var PY=window.PY||{kinh:{}};
 var HANRUN=/[\u3400-\u9fff\u{20000}-\u{2ffff}]+/gu;
 function rubyRun(run,toks){return Array.from(run).map(function(c,i){return toks[i]?'<ruby>'+c+'<rt>'+esc(toks[i])+'</rt></ruby>':c;}).join("");}
@@ -163,8 +163,8 @@ function rubyKinh(h){
 var synth=("speechSynthesis" in window&&"SpeechSynthesisUtterance" in window)?window.speechSynthesis:null;
 var saying=null,sayQueue=[];
 if(synth){synth.getVoices();}
-function sayBtn(text,label){
-  return synth&&text?'<button type="button" class="say" data-say="'+esc(text)+'" data-label="'+esc(label)+'" aria-pressed="false"><span aria-hidden="true">🔈</span> <span class="say-t">'+esc(label)+'</span></button>':"";
+function sayBtn(text,label,lang){
+  return synth&&text?'<button type="button" class="say" data-lang="'+(lang||"zh-CN")+'" data-say="'+esc(text)+'" data-label="'+esc(label)+'" aria-pressed="false"><span aria-hidden="true">🔈</span> <span class="say-t">'+esc(label)+'</span></button>':"";
 }
 function paintSay(btn,on){
   btn.setAttribute("aria-pressed",String(on));
@@ -175,9 +175,11 @@ function stopSay(){
   if(saying){paintSay(saying,false);saying=null;}
   sayQueue=[];if(synth)synth.cancel();
 }
-function zhVoice(){
-  var v=synth.getVoices(),zh=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&!/HK|yue/i.test(x.lang);});
-  return {all:v.length,voice:zh.filter(function(x){return /CN|Hans/i.test(x.lang);})[0]||zh[0]||null};
+function findVoice(lang){
+  var v=synth.getVoices(),m;
+  if(lang==="km-KH")m=v.filter(function(x){return /^(km|khm)([-_]|$)/i.test(x.lang);});
+  else{m=v.filter(function(x){return /^(zh|cmn)/i.test(x.lang)&&!/HK|yue/i.test(x.lang);});m=m.filter(function(x){return /CN|Hans/i.test(x.lang);}).concat(m);}
+  return {all:v.length,voice:m[0]||null};
 }
 function sayNote(btn,msg){
   var n=btn.parentNode.querySelector(".say-note");
@@ -186,12 +188,14 @@ function sayNote(btn,msg){
 }
 function toggleSay(btn){
   var was=saying===btn;stopSay();if(was||!synth)return;
-  var z=zhVoice(),NOVOICE="Máy chưa có giọng đọc tiếng Trung. Hãy thêm giọng Chinese trong cài đặt giọng nói của thiết bị.";
+  var lang=btn.dataset.lang||"zh-CN",km=lang==="km-KH",z=findVoice(lang),NOVOICE=km
+    ?"Máy hoặc trình duyệt này chưa có giọng đọc tiếng Khmer. Thử mở bằng Microsoft Edge (cần mạng), hoặc thêm giọng Khmer trong phần chuyển văn bản thành giọng nói trên điện thoại Android."
+    :"Máy chưa có giọng đọc tiếng Trung. Hãy thêm giọng Chinese trong cài đặt giọng nói của thiết bị.";
   if(z.all&&!z.voice){sayNote(btn,NOVOICE);return;}
   var parts=btn.dataset.say.split(/(?<=[。；])/).filter(function(p){return p.trim();});
   saying=btn;paintSay(btn,true);
   parts.forEach(function(p,i){
-    var u=new SpeechSynthesisUtterance(p);u.lang="zh-CN";u.rate=.8;if(z.voice)u.voice=z.voice;
+    var u=new SpeechSynthesisUtterance(p);u.lang=lang;u.rate=.8;if(z.voice)u.voice=z.voice;
     if(i===parts.length-1)u.onend=function(){if(saying===btn){paintSay(btn,false);saying=null;}};
     u.onerror=function(e){if(saying!==btn||e.error==="interrupted"||e.error==="canceled")return;stopSay();sayNote(btn,NOVOICE);};
     sayQueue.push(u);synth.speak(u);
@@ -288,7 +292,7 @@ function renderDetail(id){
    '<a class="back" href="'+BASE+SECS[cur].path+'">← '+SECS[cur].name+'</a>'+
    '<div class="hero"><span class="water han" aria-hidden="true">'+esc((h.t||h.vi).charAt(0))+'</span><figure><div class="frame">'+img(h)+'</div><figcaption>'+cap+'</figcaption></figure>'+
    '<div class="names"><h1>'+esc(h.vi)+'</h1><p class="al">'+esc(h.al)+'</p>'+
-   '<div class="sayrow">'+sayBtn(h.s,"Đọc tên vị")+'</div>'+
+   '<div class="sayrow">'+sayBtn(h.s,kh?"Đọc tên chữ Hán":"Đọc tên vị")+(kh?sayBtn(h.km,"Đọc tên Khmer","km-KH"):"")+'</div>'+
    (vn?'<dl class="four"><div class="vn"><dt>Tên Việt</dt><dd>'+esc(h.vi)+'</dd></div>'+
      (kh?'<div><dt>Tên Khmer</dt>'+(h.km?'<dd class="km" lang="km">'+esc(h.km)+'</dd>':'<dd><small>Chưa xác nhận được chữ Khmer</small></dd>')+'</div><div class="py"><dt>Phiên âm Khmer</dt><dd>'+esc(h.kmr)+'</dd></div>':'')+'<div class="py"><dt>Tên khoa học</dt><dd><i>'+esc(binom(h.la))+'</i></dd></div>'+
      (h.t?'<div><dt>Chữ Hán</dt><dd class="han">'+esc(h.t)+'</dd></div><div class="py"><dt>Pinyin 拼音</dt><dd>'+esc(h.py)+'</dd></div>':'')+'</dl>':
