@@ -117,7 +117,7 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "lic": "Public domain",
   "artist": "Daderot",
   "page": "https://commons.wikimedia.org/wiki/File:Amomum_villosum_-_Hong_Kong_Botanical_Garden_-_IMG_9580.JPG",
-  "note": ""
+  "note": "chưa xác nhận chắc loài"
  },
  "vn-dai-hoi": {
   "file": "hoi.jpg",
@@ -128,10 +128,10 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-ha-thu-o-do": {
-  "file": "PolygonumMultiflorum.jpg",
-  "lic": "CC BY-SA 3.0",
-  "artist": "Taken by  Fanghong",
-  "page": "https://commons.wikimedia.org/wiki/File:PolygonumMultiflorum.jpg",
+  "file": "Pleuropterus multiflorus--IMG 20181120 155531.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Sun Jiao (Interaccoonale)",
+  "page": "https://commons.wikimedia.org/wiki/File:Pleuropterus_multiflorus--IMG_20181120_155531.jpg",
   "note": ""
  },
  "vn-ha-thu-o-trang": {
@@ -142,11 +142,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-tho-phuc-linh": {
-  "file": "光葉菝葜(土茯苓) Smilax glabra -香港動植物公園 Hong Kong Botanical Garden- (9219875695).jpg",
-  "lic": "CC BY-SA 2.0",
-  "artist": "阿橋 HQ",
-  "page": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E8%91%89%E8%8F%9D%E8%91%9C(%E5%9C%9F%E8%8C%AF%E8%8B%93)_Smilax_glabra_-%E9%A6%99%E6%B8%AF%E5%8B%95%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_Hong_Kong_Botanical_Garden-_(9219875695).jpg",
-  "note": ""
+  "file": "iNaturalist 254085741 photo 455043959",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Văn Thế Phạm (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/254085741",
+  "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-thien-nien-kien": {
   "file": "thien-nien-kien-2.jpg",
@@ -188,11 +188,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-thien-mon-dong": {
-  "file": "iNaturalist 149028259 photo 256738551",
-  "lic": "CC BY 4.0",
-  "artist": "Eugene Popov (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/149028259",
-  "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
+  "file": "HK Sheung Wan Tung Wah Hospital Chinese plant Asparagus Cochinchinensis Aug-2012.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Eunfagowiums",
+  "page": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Tung_Wah_Hospital_Chinese_plant_Asparagus_Cochinchinensis_Aug-2012.JPG",
+  "note": ""
  },
  "vn-bach-bo": {
   "file": "bach-bo-1.jpg",
@@ -276,20 +276,18 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-bo-ket": {
-  "file": "cay-bo-ket-2.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/cay-bo-ket-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "iNaturalist 260688146 photo 468201666",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Hạnh Liên (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/260688146",
+  "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-thanh-hao-hoa-vang": {
-  "file": "thanh-cao-1.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/cay-thanh-cao-hoa-vang-cay-thanh-hao-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "Artemisia annua sl3.jpg",
+  "lic": "CC BY-SA 4.0",
+  "artist": "Stefan.lefnaer",
+  "page": "https://commons.wikimedia.org/wiki/File:Artemisia_annua_sl3.jpg",
+  "note": ""
  },
  "vn-cu-nau": {
   "file": "cu-nau-1.jpg",
@@ -308,10 +306,10 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-y-di": {
-  "file": "iNaturalist 364921962 photo 666206779",
+  "file": "iNaturalist 257422801 photo 461781636",
   "lic": "CC BY-NC 4.0",
-  "artist": "Kin Kỳ Ơii (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/364921962",
+  "artist": "Cory Whitney (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/257422801",
   "note": "Chụp tại Việt Nam"
  },
  "vn-dau-van-trang": {
@@ -564,7 +562,7 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "lic": "CC BY-SA 2.0",
   "artist": "阿橋 HQ",
   "page": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E9%87%91%E9%8C%A2%E8%8D%89_Desmodium_styracifolium_-%E9%A6%99%E6%B8%AF%E8%A5%BF%E8%B2%A2%E7%8D%85%E5%AD%90%E6%9C%83%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E4%B8%AD%E5%BF%83_Saikung,_Hong_Kong-_(9200911178).jpg",
-  "note": ""
+  "note": "chưa xác nhận chắc loài"
  },
  "vn-tram-bau": {
   "file": "chan-bau-1.jpg",

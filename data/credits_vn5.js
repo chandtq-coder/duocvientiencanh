@@ -16,18 +16,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
   "src": "vnras"
  },
- "vn-rau-khuc": {
-  "file": "iNaturalist 328167592 photo 594610656",
-  "lic": "CC BY-NC 4.0",
-  "artist": "onidiras-iNaturalist (iNaturalist)",
-  "page": "https://www.inaturalist.org/observations/328167592",
-  "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
- },
  "vn-hanh-la": {
-  "file": "Sansing Green Onion fields 20141206.jpg",
-  "lic": "CC BY-SA 4.0",
-  "artist": "Solomon203",
-  "page": "https://commons.wikimedia.org/wiki/File:Sansing_Green_Onion_fields_20141206.jpg",
+  "file": "Allium cepa.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Wouterhagens at Dutch Wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Allium_cepa.jpg",
   "note": "tên loài chưa được xác nhận chắc chắn"
  },
  "vn-rau-muong": {
@@ -126,7 +119,7 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-ngu-vi-tu": {
-  "file": "ngu-vi-tu-2.jpg",
+  "file": "ngu-vi-tu.jpg",
   "lic": "dùng kèm ghi nguồn",
   "artist": "VNRAS.COM",
   "page": "https://vnras.com/cay-ngu-vi-tu-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
@@ -134,10 +127,10 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-cam-thao": {
-  "file": "Glycyrrhiza glabra (liquorice), photomontage, flowers, foliage and roots (SaatPilot).jpg",
-  "lic": "CC BY 4.0",
-  "artist": "Steffen Bauer (www.saatpilot.de)",
-  "page": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(liquorice),_photomontage,_flowers,_foliage_and_roots_(SaatPilot).jpg",
+  "file": "Glycyrrhiza uralensis IMG 1086.jpg",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Michael Wolf (Webseite)",
+  "page": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_uralensis_IMG_1086.jpg",
   "note": "tên loài chưa được xác nhận chắc chắn"
  },
  "vn-bong-nuoc": {

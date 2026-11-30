@@ -21,30 +21,6 @@ window.MEDIA={
     "f": "img/g/vn-dinh-lang-8352cbec.webp"
    },
    {
-    "file": "Fruticosus leaf.jpg",
-    "lic": "CC BY-SA 3.0",
-    "artist": "DXLINH",
-    "page": "https://commons.wikimedia.org/wiki/File:Fruticosus_leaf.jpg",
-    "note": "",
-    "f": "img/g/vn-dinh-lang-1d8f0b9b.webp"
-   },
-   {
-    "file": "Fruticosus flower.jpg",
-    "lic": "CC BY-SA 3.0",
-    "artist": "DXLINH",
-    "page": "https://commons.wikimedia.org/wiki/File:Fruticosus_flower.jpg",
-    "note": "",
-    "f": "img/g/vn-dinh-lang-be3c12c4.webp"
-   },
-   {
-    "file": "The fruit fruticosus tree.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "DXLINH",
-    "page": "https://commons.wikimedia.org/wiki/File:The_fruit_fruticosus_tree.JPG",
-    "note": "",
-    "f": "img/g/vn-dinh-lang-6c89c110.webp"
-   },
-   {
     "file": "Lep Khrut.jpg",
     "lic": "CC BY-SA 3.0",
     "artist": "Takeaway",
@@ -152,22 +128,6 @@ window.MEDIA={
     "page": "https://commons.wikimedia.org/wiki/File:Celastrus_hindsii_kz02.jpg",
     "note": "Celastrus hindsii",
     "f": "img/g/vn-xa-den-e92c337c.webp"
-   },
-   {
-    "file": "Celastrus hindsii (commonly known as Xa Den).jpg",
-    "lic": "CC0",
-    "artist": "Santhosh Notagar99",
-    "page": "https://commons.wikimedia.org/wiki/File:Celastrus_hindsii_(commonly_known_as_Xa_Den).jpg",
-    "note": "Celastrus hindsii",
-    "f": "img/g/vn-xa-den-5f3e1142.webp"
-   },
-   {
-    "file": "Celastrus hindsii.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Janakiraman janaki",
-    "page": "https://commons.wikimedia.org/wiki/File:Celastrus_hindsii.jpg",
-    "note": "Celastrus hindsii",
-    "f": "img/g/vn-xa-den-1e153dd9.webp"
    },
    {
     "file": "iNaturalist 234092870 photo 416106408",
@@ -466,14 +426,6 @@ window.MEDIA={
     "page": "https://www.inaturalist.org/observations/335687028",
     "note": "Chụp tại Việt Nam · tên loài do người chụp đặt, chưa được cộng đồng xác nhận",
     "f": "img/g/vn-la-lot-33bb17a2.webp"
-   },
-   {
-    "file": "Banh Hoi Bo La Lot.jpg",
-    "lic": "CC BY 2.0",
-    "artist": "SauceSupreme",
-    "page": "https://commons.wikimedia.org/wiki/File:Banh_Hoi_Bo_La_Lot.jpg",
-    "note": "",
-    "f": "img/g/vn-la-lot-ff826f2a.webp"
    }
   ],
   "vid": [
@@ -842,15 +794,6 @@ window.MEDIA={
  "vn-ngai-cuu": {
   "img": [
    {
-    "file": "ngai-cuu-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-ngai-cuu/",
-    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-ngai-cuu-4397451f.webp"
-   },
-   {
     "file": "iNaturalist 22509775 photo 34874000",
     "lic": "CC BY-NC 4.0",
     "artist": "Luan Mai Sy (iNaturalist)",
@@ -867,28 +810,12 @@ window.MEDIA={
     "f": "img/g/vn-ngai-cuu-767a313d.webp"
    },
    {
-    "file": "iNaturalist 127237502 photo 215988198",
-    "lic": "CC BY-NC 4.0",
-    "artist": "poltak (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/127237502",
-    "note": "Chụp tại Việt Nam · Artemisia vulgaris · tên loài do người chụp đặt, chưa được cộng đồng xác nhận",
-    "f": "img/g/vn-ngai-cuu-45e0c505.webp"
-   },
-   {
     "file": "iNaturalist 136912779 photo 233740888",
     "lic": "CC BY-NC 4.0",
     "artist": "Andrew Lamb (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/136912779",
     "note": "Chụp tại Việt Nam · Artemisia indica · tên loài do người chụp đặt, chưa được cộng đồng xác nhận",
     "f": "img/g/vn-ngai-cuu-40a09fc4.webp"
-   },
-   {
-    "file": "iNaturalist 233851576 photo 415646788",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Văn Thế Phạm (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/233851576",
-    "note": "Chụp tại Việt Nam · Artemisia vulgaris · tên loài do người chụp đặt, chưa được cộng đồng xác nhận",
-    "f": "img/g/vn-ngai-cuu-4c0ddf29.webp"
    },
    {
     "file": "Artemisia vulgaris sl16.jpg",
@@ -928,13 +855,12 @@ window.MEDIA={
  "vn-nghe-vang": {
   "img": [
    {
-    "file": "nghe-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/nghe-khuong-hoang-uat-kim-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-nghe-vang-5b420b71.webp"
+    "file": "Starr-140925-1977-Curcuma longa-flowering habit-Pali o Waipio Huelo-Maui (25128294462).jpg",
+    "lic": "CC BY 3.0 us",
+    "artist": "Forest and Kim Starr",
+    "page": "https://commons.wikimedia.org/wiki/File:Starr-140925-1977-Curcuma_longa-flowering_habit-Pali_o_Waipio_Huelo-Maui_(25128294462).jpg",
+    "note": "",
+    "f": "img/g/vn-nghe-vang-b521568b.webp"
    },
    {
     "file": "Curcuma longa roots.jpg",
@@ -975,14 +901,6 @@ window.MEDIA={
     "page": "https://commons.wikimedia.org/wiki/File:Turmeric_Flower_Maharashtra_India.jpg",
     "note": "",
     "f": "img/g/vn-nghe-vang-98540e92.webp"
-   },
-   {
-    "file": "Starr-140925-1977-Curcuma longa-flowering habit-Pali o Waipio Huelo-Maui (25128294462).jpg",
-    "lic": "CC BY 3.0 us",
-    "artist": "Forest and Kim Starr",
-    "page": "https://commons.wikimedia.org/wiki/File:Starr-140925-1977-Curcuma_longa-flowering_habit-Pali_o_Waipio_Huelo-Maui_(25128294462).jpg",
-    "note": "",
-    "f": "img/g/vn-nghe-vang-b521568b.webp"
    },
    {
     "file": "Curcuma longa.jpg",
@@ -1217,22 +1135,12 @@ window.MEDIA={
  "vn-trinh-nu-hoang-cung": {
   "img": [
    {
-    "file": "trinh-nu-hoang-cung-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-trinh-nu-hoang-cung-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-trinh-nu-hoang-cung-ea0975e5.webp"
-   },
-   {
-    "file": "trinh-nu-hoang-cung.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-trinh-nu-hoang-cung-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-trinh-nu-hoang-cung-63731ee5.webp"
+    "file": "Crinum latifolium.jpg",
+    "lic": "CC BY-SA 2.5",
+    "artist": "Viren Vaz (self)",
+    "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium.jpg",
+    "note": "",
+    "f": "img/g/vn-trinh-nu-hoang-cung-56728cdf.webp"
    },
    {
     "file": "Crinum latifolium (1).jpg",
@@ -1241,14 +1149,6 @@ window.MEDIA={
     "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium_(1).jpg",
     "note": "",
     "f": "img/g/vn-trinh-nu-hoang-cung-37b7ff64.webp"
-   },
-   {
-    "file": "Crinum latifolium.jpg",
-    "lic": "CC BY-SA 2.5",
-    "artist": "Viren Vaz (self)",
-    "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium.jpg",
-    "note": "",
-    "f": "img/g/vn-trinh-nu-hoang-cung-56728cdf.webp"
    },
    {
     "file": "Crinum latifolium Flowers 1.jpg",
@@ -1281,14 +1181,6 @@ window.MEDIA={
     "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium_Fruits.jpg",
     "note": "",
     "f": "img/g/vn-trinh-nu-hoang-cung-9865fab1.webp"
-   },
-   {
-    "file": "Crinum latifolium Leaves.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Delonix",
-    "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium_Leaves.jpg",
-    "note": "",
-    "f": "img/g/vn-trinh-nu-hoang-cung-3a6f982a.webp"
    },
    {
     "file": "Crinum latifolium Flowers 2.jpg",
@@ -1390,14 +1282,6 @@ window.MEDIA={
     "page": "https://www.inaturalist.org/observations/333429163",
     "note": "Chụp tại Việt Nam · Paederia lanuginosa",
     "f": "img/g/vn-la-mo-cb9f9521.webp"
-   },
-   {
-    "file": "Lá mơ lông served with nem chua.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "A. W. Liew",
-    "page": "https://commons.wikimedia.org/wiki/File:L%C3%A1_m%C6%A1_l%C3%B4ng_served_with_nem_chua.jpg",
-    "note": "",
-    "f": "img/g/vn-la-mo-1cecd662.webp"
    }
   ],
   "vid": [
@@ -1435,15 +1319,6 @@ window.MEDIA={
     "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
     "src": "vnras",
     "f": "img/g/vn-ca-gai-leo-61adefd2.webp"
-   },
-   {
-    "file": "ca-gai-leo-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-ca-gai-leo-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-ca-gai-leo-7f52184b.webp"
    },
    {
     "file": "iNaturalist 27813411 photo 43314631",

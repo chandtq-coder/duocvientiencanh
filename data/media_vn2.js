@@ -180,14 +180,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-hung-chanh-844dcc17.webp"
    },
    {
-    "file": "iNaturalist 49029521 photo 77821322",
-    "lic": "CC BY-NC 4.0",
-    "artist": "sophiaayessa (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/49029521",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-hung-chanh-4183bbfa.webp"
-   },
-   {
     "file": "IndianBorage.jpeg",
     "lic": "CC BY-SA 3.0",
     "artist": "Eigenmusic",
@@ -346,14 +338,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-cuc-tan-c0bb66c3.webp"
    },
    {
-    "file": "iNaturalist 68323683 photo 110659235",
-    "lic": "CC BY-NC 4.0",
-    "artist": "vongocanh (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/68323683",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-cuc-tan-88c84f10.webp"
-   },
-   {
     "file": "iNaturalist 296916326 photo 534684546",
     "lic": "CC BY-NC 4.0",
     "artist": "Gary (iNaturalist)",
@@ -368,14 +352,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/237670086",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-cuc-tan-d2d69c4c.webp"
-   },
-   {
-    "file": "iNaturalist 178505894 photo 310620990",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Phan Vũ Phúc Lân (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/178505894",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-cuc-tan-01259719.webp"
    },
    {
     "file": "iNaturalist 287160880 photo 516311463",
@@ -460,14 +436,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Grote_weegbree_bloeiwijze_Plantago_major_subsp._major.jpg",
     "note": "",
     "f": "img/g/vn-ma-de-02c4d924.webp"
-   },
-   {
-    "file": "Plantago asiatica.jpg",
-    "lic": "CC BY 3.0",
-    "artist": "Shizhao",
-    "page": "https://commons.wikimedia.org/wiki/File:Plantago_asiatica.jpg",
-    "note": "",
-    "f": "img/g/vn-ma-de-bf241de5.webp"
    },
    {
     "file": "Plantago asiatica flower.jpg",
@@ -591,14 +559,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-co-tranh-6ca880f3.webp"
    },
    {
-    "file": "iNaturalist 254067926 photo 455006910",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Văn Thế Phạm (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/254067926",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-co-tranh-56769e9a.webp"
-   },
-   {
     "file": "Imperata cylindrica tigaya colony.jpg",
     "lic": "CC BY-SA 3.0",
     "artist": "No machine-readable author provided. Keisotyo assumed (based on copyright claims).",
@@ -690,14 +650,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/250269272",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-xuyen-tam-lien-124c3061.webp"
-   },
-   {
-    "file": "iNaturalist 277559641 photo 498382832",
-    "lic": "CC BY-NC 4.0",
-    "artist": "myduyensus (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/277559641",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-xuyen-tam-lien-db9617e4.webp"
    },
    {
     "file": "Andrographis paniculata Plant.JPG",
@@ -991,22 +943,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-nghe-den-a3ed8052.webp"
    },
    {
-    "file": "Curcuma zedoaria Bluete.jpg",
-    "lic": "CC BY 2.5",
-    "artist": "Michael Wolf",
-    "page": "https://commons.wikimedia.org/wiki/File:Curcuma_zedoaria_Bluete.jpg",
-    "note": "",
-    "f": "img/g/vn-nghe-den-843835a1.webp"
-   },
-   {
-    "file": "Curcuma zedoaria Habitus.jpg",
-    "lic": "CC BY 2.5",
-    "artist": "Michael Wolf",
-    "page": "https://commons.wikimedia.org/wiki/File:Curcuma_zedoaria_Habitus.jpg",
-    "note": "",
-    "f": "img/g/vn-nghe-den-3667d062.webp"
-   },
-   {
     "file": "iNaturalist 362594095 photo 661807534",
     "lic": "CC BY-NC 4.0",
     "artist": "joneswurf (iNaturalist)",
@@ -1124,16 +1060,8 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "lic": "Public domain",
     "artist": "Daderot",
     "page": "https://commons.wikimedia.org/wiki/File:Amomum_villosum_-_Hong_Kong_Botanical_Garden_-_IMG_9580.JPG",
-    "note": "",
+    "note": "chưa xác nhận chắc loài",
     "f": "img/g/vn-sa-nhan-86d0312a.webp"
-   },
-   {
-    "file": "Dried amomum villosum.jpg",
-    "lic": "CC0",
-    "artist": "Fumikas Sagisavas",
-    "page": "https://commons.wikimedia.org/wiki/File:Dried_amomum_villosum.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-sa-nhan-f5ca6081.webp"
    }
   ],
   "vid": [
@@ -1199,14 +1127,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Guangxi_red_star_anise.jpg",
     "note": "",
     "f": "img/g/vn-dai-hoi-0d75268d.webp"
-   },
-   {
-    "file": "iNaturalist 328893645 photo 596075511",
-    "lic": "CC BY-NC 4.0",
-    "artist": "drphuongthaoduoc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/328893645",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-dai-hoi-dd8ee100.webp"
    }
   ],
   "vid": []
@@ -1214,21 +1134,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-ha-thu-o-do": {
   "img": [
    {
-    "file": "PolygonumMultiflorum.jpg",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Taken by  Fanghong",
-    "page": "https://commons.wikimedia.org/wiki/File:PolygonumMultiflorum.jpg",
+    "file": "Pleuropterus multiflorus--IMG 20181120 155531.jpg",
+    "lic": "CC BY 4.0",
+    "artist": "Sun Jiao (Interaccoonale)",
+    "page": "https://commons.wikimedia.org/wiki/File:Pleuropterus_multiflorus--IMG_20181120_155531.jpg",
     "note": "",
-    "f": "img/g/vn-ha-thu-o-do-8c821332.webp"
-   },
-   {
-    "file": "ha-thu-o-do-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/ha-thu-o-do-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-ha-thu-o-do-41ec4531.webp"
+    "f": "img/g/vn-ha-thu-o-do-d96f05bb.webp"
    },
    {
     "file": "Pleuropterus multiflorus--IMG 20181120 155613.jpg",
@@ -1253,14 +1164,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Polygonummultiflorumrootdried.jpg",
     "note": "",
     "f": "img/g/vn-ha-thu-o-do-b45c0d78.webp"
-   },
-   {
-    "file": "Pleuropterus multiflorus--IMG 20181120 155531.jpg",
-    "lic": "CC BY 4.0",
-    "artist": "Sun Jiao (Interaccoonale)",
-    "page": "https://commons.wikimedia.org/wiki/File:Pleuropterus_multiflorus--IMG_20181120_155531.jpg",
-    "note": "",
-    "f": "img/g/vn-ha-thu-o-do-d96f05bb.webp"
    }
   ],
   "vid": [
@@ -1280,24 +1183,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/233870770",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-ha-thu-o-trang-3b5f2964.webp"
-   },
-   {
-    "file": "ha-thu-o-trang-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/ha-thu-o-trang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-ha-thu-o-trang-0d080224.webp"
-   },
-   {
-    "file": "ha-thu-o-trang-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/ha-thu-o-trang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-ha-thu-o-trang-4449efcb.webp"
    },
    {
     "file": "iNaturalist 233870770 photo 415683502",
@@ -1320,14 +1205,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  },
  "vn-tho-phuc-linh": {
   "img": [
-   {
-    "file": "光葉菝葜(土茯苓) Smilax glabra -香港動植物公園 Hong Kong Botanical Garden- (9219875695).jpg",
-    "lic": "CC BY-SA 2.0",
-    "artist": "阿橋 HQ",
-    "page": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E8%91%89%E8%8F%9D%E8%91%9C(%E5%9C%9F%E8%8C%AF%E8%8B%93)_Smilax_glabra_-%E9%A6%99%E6%B8%AF%E5%8B%95%E6%A4%8D%E7%89%A9%E5%85%AC%E5%9C%92_Hong_Kong_Botanical_Garden-_(9219875695).jpg",
-    "note": "",
-    "f": "img/g/vn-tho-phuc-linh-fc39a3b0.webp"
-   },
    {
     "file": "iNaturalist 254085741 photo 455043959",
     "lic": "CC BY-NC 4.0",
@@ -1363,22 +1240,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/6109664",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-thien-nien-kien-43a42cd5.webp"
-   },
-   {
-    "file": "iNaturalist 805229 photo 1014800",
-    "lic": "CC BY-NC-SA 4.0",
-    "artist": "Johannes Lundberg (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/805229",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-thien-nien-kien-85794cfd.webp"
-   },
-   {
-    "file": "iNaturalist 6109664 photo 7645370",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Cây làm thuốc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/6109664",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-thien-nien-kien-68a49858.webp"
    },
    {
     "file": "Homalomena occulta - Saigon Zoo and Botanical Gardens - Ho Chi Minh City, Vietnam - DSC01251.JPG",
@@ -1527,14 +1388,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Chrysanthemum_indicum2.jpg",
     "note": "",
     "f": "img/g/vn-cuc-hoa-94525ad5.webp"
-   },
-   {
-    "file": "نبتة الاقحوان الهندي.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Roaa amer zatari",
-    "page": "https://commons.wikimedia.org/wiki/File:%D9%86%D8%A8%D8%AA%D8%A9_%D8%A7%D9%84%D8%A7%D9%82%D8%AD%D9%88%D8%A7%D9%86_%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A.jpg",
-    "note": "",
-    "f": "img/g/vn-cuc-hoa-689f2424.webp"
    }
   ],
   "vid": [
@@ -1634,23 +1487,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-mach-mon-2bddfa2f.webp"
    },
    {
-    "file": "cay-mach-mon-dong-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-mach-mon-dong-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-mach-mon-da3220b7.webp"
-   },
-   {
-    "file": "iNaturalist 400988686 photo 735934812",
-    "lic": "CC BY-NC 4.0",
-    "artist": "paulineee28 (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/400988686",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-mach-mon-dbfe4dd7.webp"
-   },
-   {
     "file": "iNaturalist 256461170 photo 459832755",
     "lic": "CC BY-NC 4.0",
     "artist": "machupichu333 (iNaturalist)",
@@ -1686,28 +1522,27 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-thien-mon-dong": {
   "img": [
    {
+    "file": "HK Sheung Wan Tung Wah Hospital Chinese plant Asparagus Cochinchinensis Aug-2012.JPG",
+    "lic": "CC BY-SA 3.0",
+    "artist": "Eunfagowiums",
+    "page": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Tung_Wah_Hospital_Chinese_plant_Asparagus_Cochinchinensis_Aug-2012.JPG",
+    "note": "",
+    "f": "img/g/vn-thien-mon-dong-323e991f.webp"
+   },
+   {
     "file": "iNaturalist 149028259 photo 256738551",
     "lic": "CC BY 4.0",
     "artist": "Eugene Popov (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/149028259",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn · chưa xác nhận chắc loài",
     "f": "img/g/vn-thien-mon-dong-58fc1df1.webp"
-   },
-   {
-    "file": "cay-thien-mon-dong-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-thien-mon-dong-day-toc-tien-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-thien-mon-dong-afe086e6.webp"
    },
    {
     "file": "iNaturalist 149028259 photo 256738556",
     "lic": "CC BY 4.0",
     "artist": "Eugene Popov (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/149028259",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn · chưa xác nhận chắc loài",
     "f": "img/g/vn-thien-mon-dong-99bf94c9.webp"
    },
    {
@@ -1715,7 +1550,7 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "lic": "CC BY 4.0",
     "artist": "Eugene Popov (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/149028259",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn · chưa xác nhận chắc loài",
     "f": "img/g/vn-thien-mon-dong-861583b9.webp"
    },
    {
@@ -1723,16 +1558,8 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "lic": "CC BY 4.0",
     "artist": "M108t",
     "page": "https://commons.wikimedia.org/wiki/File:Asparagus_cochinchinensis_fruits_in_Yonaguni_Island,_Okinawa.jpg",
-    "note": "",
+    "note": "chưa xác nhận chắc loài",
     "f": "img/g/vn-thien-mon-dong-161d26ba.webp"
-   },
-   {
-    "file": "HK Sheung Wan Tung Wah Hospital Chinese plant Asparagus Cochinchinensis Aug-2012.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Eunfagowiums",
-    "page": "https://commons.wikimedia.org/wiki/File:HK_Sheung_Wan_Tung_Wah_Hospital_Chinese_plant_Asparagus_Cochinchinensis_Aug-2012.JPG",
-    "note": "",
-    "f": "img/g/vn-thien-mon-dong-323e991f.webp"
    }
   ],
   "vid": []
@@ -1756,30 +1583,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
     "src": "vnras",
     "f": "img/g/vn-bach-bo-ff737f08.webp"
-   },
-   {
-    "file": "iNaturalist 328145696 photo 594565652",
-    "lic": "CC BY-NC 4.0",
-    "artist": "drphuongthaoduoc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/328145696",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-bach-bo-c7844217.webp"
-   },
-   {
-    "file": "iNaturalist 254960245 photo 456803129",
-    "lic": "CC BY-NC 4.0",
-    "artist": "JODY HSIEH (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/254960245",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-bach-bo-bbf395c7.webp"
-   },
-   {
-    "file": "iNaturalist 250298062 photo 447617368",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Văn Thế Phạm (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/250298062",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-bach-bo-07d64190.webp"
    },
    {
     "file": "iNaturalist 177356183 photo 308385952",
@@ -1939,14 +1742,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Kinmen_Erythrina_variegata.jpg",
     "note": "",
     "f": "img/g/vn-vong-nem-9cc82cac.webp"
-   },
-   {
-    "file": "Erythrina variegata 118670006.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Dinesh Valke",
-    "page": "https://commons.wikimedia.org/wiki/File:Erythrina_variegata_118670006.jpg",
-    "note": "",
-    "f": "img/g/vn-vong-nem-01a6dfff.webp"
    }
   ],
   "vid": [
@@ -2208,15 +2003,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-thao-quyet-minh-f2e6a67d.webp"
    },
    {
-    "file": "thao-quyet-minh-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-thao-quyet-minh-hat-muong-dau-ma-luc-dau-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-thao-quyet-minh-6d2174b5.webp"
-   },
-   {
     "file": "iNaturalist 328293795 photo 594861757",
     "lic": "CC BY-NC 4.0",
     "artist": "drphuongthaoduoc (iNaturalist)",
@@ -2247,14 +2033,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/337027580",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-thao-quyet-minh-24539ffb.webp"
-   },
-   {
-    "file": "iNaturalist 340298608 photo 619245343",
-    "lic": "CC BY-NC 4.0",
-    "artist": "silenceinthew00ds (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/340298608",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-thao-quyet-minh-5196f049.webp"
    },
    {
     "file": "iNaturalist 416522483 photo 767110102",
@@ -2317,14 +2095,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-oi-706ba033.webp"
    },
    {
-    "file": "iNaturalist 259354967 photo 465548028",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Al Losk (Lifebra) (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/259354967",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-oi-c1765f88.webp"
-   },
-   {
     "file": "iNaturalist 165438962 photo 286380174",
     "lic": "CC BY-NC 4.0",
     "artist": "minh_duc18 (iNaturalist)",
@@ -2379,15 +2149,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/50214614",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-sim-bd08259d.webp"
-   },
-   {
-    "file": "cay-sim-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-sim-cay-duong-le-son-nham-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-sim-3b998040.webp"
    },
    {
     "file": "cay-sim-1.jpg",
@@ -2626,21 +2387,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-bo-ket": {
   "img": [
    {
-    "file": "cay-bo-ket-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-bo-ket-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-bo-ket-f166ffe5.webp"
-   },
-   {
-    "file": "iNaturalist 329421548 photo 597134237",
+    "file": "iNaturalist 260688146 photo 468201666",
     "lic": "CC BY-NC 4.0",
-    "artist": "drphuongthaoduoc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/329421548",
+    "artist": "Hạnh Liên (iNaturalist)",
+    "page": "https://www.inaturalist.org/observations/260688146",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-bo-ket-7ef11f39.webp"
+    "f": "img/g/vn-bo-ket-526e6dfa.webp"
    },
    {
     "file": "iNaturalist 328146615 photo 594567457",
@@ -2649,22 +2401,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/328146615",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-bo-ket-8ccfe754.webp"
-   },
-   {
-    "file": "iNaturalist 329421577 photo 597134283",
-    "lic": "CC BY-NC 4.0",
-    "artist": "drphuongthaoduoc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/329421577",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-bo-ket-b45a2eee.webp"
-   },
-   {
-    "file": "iNaturalist 260688146 photo 468201666",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Hạnh Liên (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/260688146",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-bo-ket-526e6dfa.webp"
    },
    {
     "file": "Bồ kết - Gleditsia australis.JPG",
@@ -2688,13 +2424,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-thanh-hao-hoa-vang": {
   "img": [
    {
-    "file": "thanh-cao-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-thanh-cao-hoa-vang-cay-thanh-hao-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-thanh-hao-hoa-vang-a25c3680.webp"
+    "file": "Artemisia annua sl3.jpg",
+    "lic": "CC BY-SA 4.0",
+    "artist": "Stefan.lefnaer",
+    "page": "https://commons.wikimedia.org/wiki/File:Artemisia_annua_sl3.jpg",
+    "note": "",
+    "f": "img/g/vn-thanh-hao-hoa-vang-de015f12.webp"
    },
    {
     "file": "Gardenology.org-IMG 2897 rbgs11jan.jpg",
@@ -2711,14 +2446,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Artemisia_annua_detail.jpeg",
     "note": "",
     "f": "img/g/vn-thanh-hao-hoa-vang-af8d8657.webp"
-   },
-   {
-    "file": "Artemisia annua sl3.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Stefan.lefnaer",
-    "page": "https://commons.wikimedia.org/wiki/File:Artemisia_annua_sl3.jpg",
-    "note": "",
-    "f": "img/g/vn-thanh-hao-hoa-vang-de015f12.webp"
    },
    {
     "file": "Artemisia annua kz06.jpg",
@@ -2808,12 +2535,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-y-di": {
   "img": [
    {
-    "file": "iNaturalist 364921962 photo 666206779",
+    "file": "iNaturalist 257422801 photo 461781636",
     "lic": "CC BY-NC 4.0",
-    "artist": "Kin Kỳ Ơii (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/364921962",
+    "artist": "Cory Whitney (iNaturalist)",
+    "page": "https://www.inaturalist.org/observations/257422801",
     "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-y-di-071b9f27.webp"
+    "f": "img/g/vn-y-di-e08f8edd.webp"
    },
    {
     "file": "y-di-1.jpg",
@@ -2823,23 +2550,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
     "src": "vnras",
     "f": "img/g/vn-y-di-0dddb388.webp"
-   },
-   {
-    "file": "y-di-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/y-di-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-y-di-cea830dc.webp"
-   },
-   {
-    "file": "iNaturalist 257422801 photo 461781636",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Cory Whitney (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/257422801",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-y-di-e08f8edd.webp"
    },
    {
     "file": "iNaturalist 178744291 photo 311081395",
@@ -2856,14 +2566,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/328166866",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-y-di-9b16c8f4.webp"
-   },
-   {
-    "file": "iNaturalist 364921962 photo 666215878",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Kin Kỳ Ơii (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/364921962",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-y-di-4c5761af.webp"
    },
    {
     "file": "iNaturalist 234071333 photo 416064717",
@@ -2906,24 +2608,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-dau-van-trang-db1a00f4.webp"
    },
    {
-    "file": "bach-bien-dau-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/bach-bien-dau-cay-dau-van-trang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-dau-van-trang-61f5c431.webp"
-   },
-   {
-    "file": "bach-bien-dau-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/bach-bien-dau-cay-dau-van-trang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-dau-van-trang-2581ee7b.webp"
-   },
-   {
     "file": "Arya.komak.bulak lor.2019.0.jpg",
     "lic": "CC BY-SA 4.0",
     "artist": "Aris riyanto",
@@ -2956,36 +2640,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-dau-van-trang-c32d6b28.webp"
    },
    {
-    "file": "Lablab purpureus5.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Meneerke bloem",
-    "page": "https://commons.wikimedia.org/wiki/File:Lablab_purpureus5.JPG",
-    "note": "",
-    "f": "img/g/vn-dau-van-trang-d24319d2.webp"
-   },
-   {
     "file": "iNaturalist 233635596 photo 415235863",
     "lic": "CC BY-NC 4.0",
     "artist": "Văn Thế Phạm (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/233635596",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-dau-van-trang-61385c20.webp"
-   },
-   {
-    "file": "iNaturalist 328181475 photo 594639280",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Michela Daraio (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/328181475",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-dau-van-trang-dfda2631.webp"
-   },
-   {
-    "file": "iNaturalist 328874500 photo 596573530",
-    "lic": "CC BY-NC 4.0",
-    "artist": "tobisim79 (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/328874500",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-dau-van-trang-43a66688.webp"
    }
   ],
   "vid": [
@@ -3210,14 +2870,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-gac-2dd0aa4d.webp"
    },
    {
-    "file": "iNaturalist 125438693 photo 212725540",
-    "lic": "CC BY-NC 4.0",
-    "artist": "flovh (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/125438693",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-gac-f16732cb.webp"
-   },
-   {
     "file": "iNaturalist 373513420 photo 682622423",
     "lic": "CC BY-NC 4.0",
     "artist": "Aliaksandr Mialik (iNaturalist)",
@@ -3353,14 +3005,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/295317886",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-muop-dang-27b9d58e.webp"
-   },
-   {
-    "file": "iNaturalist 145098459 photo 249184703",
-    "lic": "CC BY 4.0",
-    "artist": "Павлик Лисицын (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/145098459",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-muop-dang-9c21af64.webp"
    }
   ],
   "vid": [
@@ -3460,14 +3104,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Mandarin_Oranges_(Citrus_Reticulata).jpg",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-quyt-be5e20c4.webp"
-   },
-   {
-    "file": "Citrus reticulata Mandarynka 2023-10-31 01.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Agnieszka Kwiecień, Nova",
-    "page": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_Mandarynka_2023-10-31_01.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-quyt-39d8e9e9.webp"
    }
   ],
   "vid": []
@@ -3482,15 +3118,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
     "src": "vnras",
     "f": "img/g/vn-buoi-f9c2dfce.webp"
-   },
-   {
-    "file": "buoi.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-buoi-cay-bong-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-buoi-6dc380b7.webp"
    },
    {
     "file": "iNaturalist 333005193 photo 604475518",
@@ -3691,14 +3318,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Gardenology.org-IMG_7575_qsbg11mar.jpg",
     "note": "",
     "f": "img/g/vn-sam-dai-hanh-87730345.webp"
-   },
-   {
-    "file": "Yawar piri piri (Eleutherine bulbosa), detalle de sus hojas.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "François Delonnay",
-    "page": "https://commons.wikimedia.org/wiki/File:Yawar_piri_piri_(Eleutherine_bulbosa),_detalle_de_sus_hojas.jpg",
-    "note": "",
-    "f": "img/g/vn-sam-dai-hanh-100bc71c.webp"
    }
   ],
   "vid": [
@@ -4006,7 +3625,7 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "lic": "CC BY-NC 4.0",
     "artist": "tonghamaianh_22150014 (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/231021861",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
+    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn · chưa xác nhận chắc loài",
     "f": "img/g/vn-cot-toai-bo-cbb4a868.webp"
    },
    {
@@ -4032,15 +3651,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-cau-tich-d5951765.webp"
    },
    {
-    "file": "cau-tich.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-cau-tich-cay-long-cu-ly-kim-mao-cau-tich-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-cau-tich-414c53eb.webp"
-   },
-   {
     "file": "iNaturalist 258533622 photo 463877417",
     "lic": "CC BY-NC 4.0",
     "artist": "Văn Thế Phạm (iNaturalist)",
@@ -4055,14 +3665,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/258533622",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-cau-tich-ecea2f2d.webp"
-   },
-   {
-    "file": "iNaturalist 259445175 photo 465730456",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Al Losk (Lifebra) (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/259445175",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-cau-tich-75c9d44b.webp"
    },
    {
     "file": "iNaturalist 279416830 photo 501753429",
@@ -4820,14 +4422,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-re-quat-0b4d6224.webp"
    },
    {
-    "file": "iNaturalist 392038879 photo 718412396",
-    "lic": "CC BY-NC 4.0",
-    "artist": "blue3n (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/392038879",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-re-quat-fbf25201.webp"
-   },
-   {
     "file": "Belamcanda chinensis 2007.jpg",
     "lic": "CC BY 2.5",
     "artist": "Tom Murphy VII",
@@ -5189,22 +4783,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:A_plant_of_Datura_metel.JPG",
     "note": "",
     "f": "img/g/vn-ca-doc-duoc-5e57c3c3.webp"
-   },
-   {
-    "file": "Datura metel kz01.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Krzysztof Ziarnek, Kenraiz",
-    "page": "https://commons.wikimedia.org/wiki/File:Datura_metel_kz01.jpg",
-    "note": "",
-    "f": "img/g/vn-ca-doc-duoc-fc51fd48.webp"
-   },
-   {
-    "file": "Дурман индийский - цветок (1).jpg",
-    "lic": "CC0",
-    "artist": "ИринаЯ",
-    "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D1%83%D1%80%D0%BC%D0%B0%D0%BD_%D0%B8%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9_-_%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%BA_(1).jpg",
-    "note": "",
-    "f": "img/g/vn-ca-doc-duoc-b6cfd9e3.webp"
    }
   ],
   "vid": [
@@ -5302,14 +4880,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/246285649",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-thau-dau-de5df9df.webp"
-   },
-   {
-    "file": "iNaturalist 69797110 photo 113340695",
-    "lic": "CC BY 4.0",
-    "artist": "Zac Peterson (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/69797110",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-thau-dau-b6d5890b.webp"
    }
   ],
   "vid": []
@@ -5431,15 +5001,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-co-sua-la-nho-b7f17011.webp"
    },
    {
-    "file": "co-sua-nho-la-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/co-sua-nho-la-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-co-sua-la-nho-94f79e8b.webp"
-   },
-   {
     "file": "iNaturalist 225861438 photo 400497789",
     "lic": "CC BY 4.0",
     "artist": "jimmy (iNaturalist)",
@@ -5472,22 +5033,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-co-sua-la-nho-d25d7479.webp"
    },
    {
-    "file": "iNaturalist 181310589 photo 315970066",
-    "lic": "CC BY-NC 4.0",
-    "artist": "sucker69420 (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/181310589",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-co-sua-la-nho-91326a7c.webp"
-   },
-   {
-    "file": "iNaturalist 264489932 photo 474931600",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Kin Kỳ Ơii (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/264489932",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-co-sua-la-nho-7679dcd4.webp"
-   },
-   {
     "file": "iNaturalist 308455843 photo 556496002",
     "lic": "CC0",
     "artist": "Ithinkmynameis (iNaturalist)",
@@ -5511,7 +5056,7 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "lic": "CC BY-SA 2.0",
     "artist": "阿橋 HQ",
     "page": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E9%87%91%E9%8C%A2%E8%8D%89_Desmodium_styracifolium_-%E9%A6%99%E6%B8%AF%E8%A5%BF%E8%B2%A2%E7%8D%85%E5%AD%90%E6%9C%83%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E4%B8%AD%E5%BF%83_Saikung,_Hong_Kong-_(9200911178).jpg",
-    "note": "",
+    "note": "chưa xác nhận chắc loài",
     "f": "img/g/vn-kim-tien-thao-cc75be45.webp"
    }
   ],
@@ -5557,28 +5102,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-tram-bau-752045bb.webp"
    },
    {
-    "file": "iNaturalist 240322305 photo 428146246",
-    "lic": "CC BY-NC 4.0",
-    "artist": "nguyenvanho (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/240322305",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-tram-bau-40a8a6cf.webp"
-   },
-   {
     "file": "iNaturalist 240322305 photo 428146293",
     "lic": "CC BY-NC 4.0",
     "artist": "nguyenvanho (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/240322305",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-tram-bau-6c612dae.webp"
-   },
-   {
-    "file": "iNaturalist 150032457 photo 258627827",
-    "lic": "CC BY 4.0",
-    "artist": "Eugene Popov (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/150032457",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-tram-bau-772d86f7.webp"
    },
    {
     "file": "iNaturalist 167713416 photo 289532675",
@@ -5609,15 +5138,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
     "src": "vnras",
     "f": "img/g/vn-xoan-d4de25cd.webp"
-   },
-   {
-    "file": "xoan-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-xoan-cay-sau-dau-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-xoan-316b6445.webp"
    },
    {
     "file": "iNaturalist 278874701 photo 500753238",
@@ -5768,46 +5288,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-mo-qua-c2348629.webp"
    },
    {
-    "file": "iNaturalist 10706121 photo 14952960",
-    "lic": "CC BY 4.0",
-    "artist": "Shawn O'Donnell (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/10706121",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mo-qua-03806e2c.webp"
-   },
-   {
-    "file": "iNaturalist 10706121 photo 14952955",
-    "lic": "CC BY 4.0",
-    "artist": "Shawn O'Donnell (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/10706121",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mo-qua-9ed3ebe1.webp"
-   },
-   {
-    "file": "iNaturalist 358835877 photo 654652304",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Thành SUS (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/358835877",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mo-qua-f2c47756.webp"
-   },
-   {
-    "file": "iNaturalist 358863589 photo 654706142",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Thành SUS (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/358863589",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mo-qua-354eb897.webp"
-   },
-   {
-    "file": "iNaturalist 358835907 photo 654652392",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Thành SUS (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/358835907",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mo-qua-651f96a0.webp"
-   },
-   {
     "file": "Maclura-cochinchinensis-SF22331-02.jpg",
     "lic": "CC BY-SA 4.0",
     "artist": "Steve Fitzgerald",
@@ -5835,15 +5315,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/291797347",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-diep-ca-78b4be63.webp"
-   },
-   {
-    "file": "diep-ca-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/diep-ca/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-diep-ca-55367d0a.webp"
    },
    {
     "file": "diep-ca-2.jpg",
@@ -6028,14 +5499,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-ich-mau-77a0466a.webp"
    },
    {
-    "file": "Leonurus japonicus (Chinese motherwort), dense clump of flowering plants with pink flower spikes and deeply divided leaves (SaatPilot).jpg",
-    "lic": "CC BY 4.0",
-    "artist": "Steffen Bauer (www.saatpilot.de)",
-    "page": "https://commons.wikimedia.org/wiki/File:Leonurus_japonicus_(Chinese_motherwort),_dense_clump_of_flowering_plants_with_pink_flower_spikes_and_deeply_divided_leaves_(SaatPilot).jpg",
-    "note": "",
-    "f": "img/g/vn-ich-mau-dd179bbd.webp"
-   },
-   {
     "file": "Leonurus japonicus (Chinese motherwort) (SaatPilot).jpg",
     "lic": "CC BY 4.0",
     "artist": "Steffen Bauer (www.saatpilot.de)",
@@ -6171,15 +5634,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-don-la-do-5705085e.webp"
    },
    {
-    "file": "don-la-do-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-don-la-do-don-tuong-quan-don-tia-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-don-la-do-e14f1518.webp"
-   },
-   {
     "file": "iNaturalist 328174487 photo 594625725",
     "lic": "CC BY-NC 4.0",
     "artist": "drphuongthaoduoc (iNaturalist)",
@@ -6243,14 +5697,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-sam-bo-chinh-cc2c80c6.webp"
    },
    {
-    "file": "Abelmoschus sagittifolius 01.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Prenn",
-    "page": "https://commons.wikimedia.org/wiki/File:Abelmoschus_sagittifolius_01.JPG",
-    "note": "",
-    "f": "img/g/vn-sam-bo-chinh-4ef34222.webp"
-   },
-   {
     "file": "Abelmoschus sagittifolius at Kudayathoor.jpg",
     "lic": "CC BY-SA 4.0",
     "artist": "Jeevan Jose, Kerala, India",
@@ -6273,22 +5719,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Abelmoschus_sagittifolius_00755.JPG",
     "note": "",
     "f": "img/g/vn-sam-bo-chinh-18d8e410.webp"
-   },
-   {
-    "file": "Abelmoschus sagittifolius in Kudayathoor.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Jeevan Jose, Kerala, India",
-    "page": "https://commons.wikimedia.org/wiki/File:Abelmoschus_sagittifolius_in_Kudayathoor.jpg",
-    "note": "",
-    "f": "img/g/vn-sam-bo-chinh-b9094485.webp"
-   },
-   {
-    "file": "Abelmoschus sagittifolius.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Prenn",
-    "page": "https://commons.wikimedia.org/wiki/File:Abelmoschus_sagittifolius.JPG",
-    "note": "",
-    "f": "img/g/vn-sam-bo-chinh-9dbd32fd.webp"
    },
    {
     "file": "Sambochinh1.jpg",

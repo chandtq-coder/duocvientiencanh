@@ -160,100 +160,51 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
   ]
  },
  "vn-rau-khuc": {
-  "img": [
-   {
-    "file": "iNaturalist 328167592 photo 594610656",
-    "lic": "CC BY-NC 4.0",
-    "artist": "onidiras-iNaturalist (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/328167592",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-cae5bfe4.webp"
-   },
-   {
-    "file": "iNaturalist 263840096 photo 474055202",
-    "lic": "CC BY-NC 4.0",
-    "artist": "yossarianc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/263840096",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-318c73f8.webp"
-   },
-   {
-    "file": "iNaturalist 141762680 photo 242930833",
-    "lic": "CC BY 4.0",
-    "artist": "Eugene Popov (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/141762680",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-b31b7069.webp"
-   },
-   {
-    "file": "iNaturalist 265130530 photo 476179042",
-    "lic": "CC BY 4.0",
-    "artist": "Andre Hosper (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/265130530",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-dc695fcd.webp"
-   },
-   {
-    "file": "iNaturalist 201903879 photo 356492804",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Dolordebarriga (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/201903879",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-f9acfdbf.webp"
-   },
-   {
-    "file": "iNaturalist 266895690 photo 479570737",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Ngoc Thu Tat (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/266895690",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-9a1ad7c9.webp"
-   },
-   {
-    "file": "iNaturalist 144588339 photo 248190131",
-    "lic": "CC BY-NC 4.0",
-    "artist": "lougarou (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/144588339",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-3382ed21.webp"
-   },
-   {
-    "file": "iNaturalist 213104222 photo 376603720",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Ray Yan (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/213104222",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-6474d9c0.webp"
-   },
-   {
-    "file": "iNaturalist 207528680 photo 367091807",
-    "lic": "CC BY-NC 4.0",
-    "artist": "emanon (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/207528680",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-5fc31c24.webp"
-   },
-   {
-    "file": "iNaturalist 338080290 photo 614737572",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Anders Haglund (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/338080290",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-rau-khuc-87e6a480.webp"
-   }
-  ],
-  "vid": []
+  "img": [],
+  "vid": [],
+  "look": {
+   "title": "Ảnh tham khảo: cây khúc hoa vàng (loài gần)",
+   "text": [
+    "Trang này chưa có ảnh khớp với loài được mô tả (Gnaphalium polycaulon, khúc nếp theo sách). Các ảnh dưới đây là cây khúc có cụm hoa vàng tươi ở ngọn, nhiều khả năng là loài Pseudognaphalium affine. Tên gọi ‘khúc nếp’, ‘khúc tẻ’ ở các nguồn không thống nhất; đừng dựa vào ảnh này để định danh."
+   ],
+   "img": [
+    {
+     "file": "iNaturalist 328167592 photo 594610656",
+     "lic": "CC BY-NC 4.0",
+     "artist": "onidiras-iNaturalist (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/328167592",
+     "note": "Khúc hoa vàng (nghi Pseudognaphalium affine) – KHÔNG khớp loài mô tả ở trang này",
+     "f": "img/g/look-khuc-vang-cae5bfe4.webp"
+    },
+    {
+     "file": "iNaturalist 263840096 photo 474055202",
+     "lic": "CC BY-NC 4.0",
+     "artist": "yossarianc (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/263840096",
+     "note": "Khúc hoa vàng (nghi Pseudognaphalium affine) – KHÔNG khớp loài mô tả ở trang này",
+     "f": "img/g/look-khuc-vang-318c73f8.webp"
+    },
+    {
+     "file": "iNaturalist 141762680 photo 242930833",
+     "lic": "CC BY 4.0",
+     "artist": "Eugene Popov (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/141762680",
+     "note": "Khúc hoa vàng (nghi Pseudognaphalium affine) – KHÔNG khớp loài mô tả ở trang này",
+     "f": "img/g/look-khuc-vang-b31b7069.webp"
+    },
+    {
+     "file": "iNaturalist 265130530 photo 476179042",
+     "lic": "CC BY 4.0",
+     "artist": "Andre Hosper (iNaturalist)",
+     "page": "https://www.inaturalist.org/observations/265130530",
+     "note": "Khúc hoa vàng (nghi Pseudognaphalium affine) – KHÔNG khớp loài mô tả ở trang này",
+     "f": "img/g/look-khuc-vang-dc695fcd.webp"
+    }
+   ]
+  }
  },
  "vn-hanh-la": {
   "img": [
-   {
-    "file": "Sansing Green Onion fields 20141206.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Solomon203",
-    "page": "https://commons.wikimedia.org/wiki/File:Sansing_Green_Onion_fields_20141206.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-hanh-la-4ed89650.webp"
-   },
    {
     "file": "Allium cepa.jpg",
     "lic": "CC BY-SA 3.0",
@@ -358,14 +309,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/142519589",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-rau-muong-a8b1de2c.webp"
-   },
-   {
-    "file": "iNaturalist 391709998 photo 717783106",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Nico Vromant (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/391709998",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-rau-muong-48b7af22.webp"
    },
    {
     "file": "iNaturalist 277275614 photo 497886479",
@@ -1113,22 +1056,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-ot-c6c75a3f.webp"
    },
    {
-    "file": "Capsicum frutescens (3).jpg",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Prenn",
-    "page": "https://commons.wikimedia.org/wiki/File:Capsicum_frutescens_(3).jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-ot-576b7396.webp"
-   },
-   {
-    "file": "iNaturalist 278672192 photo 500385816",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Ranh Nguyenthi (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/278672192",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-ot-b2fd2f64.webp"
-   },
-   {
     "file": "iNaturalist 45345342 photo 71902662",
     "lic": "CC BY-NC 4.0",
     "artist": "dansg (iNaturalist)",
@@ -1143,14 +1070,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/186265345",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-ot-09810d58.webp"
-   },
-   {
-    "file": "Capsicum annuum (2).JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Prenn",
-    "page": "https://commons.wikimedia.org/wiki/File:Capsicum_annuum_(2).JPG",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-ot-91845153.webp"
    }
   ],
   "vid": [
@@ -1319,14 +1238,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-vu-sua-198a019b.webp"
    },
    {
-    "file": "iNaturalist 352432210 photo 643253812",
-    "lic": "CC BY-NC 4.0",
-    "artist": "© Nyi Nyi Aung (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/352432210",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-vu-sua-c4560971.webp"
-   },
-   {
     "file": "iNaturalist 296955626 photo 534761289",
     "lic": "CC BY-NC 4.0",
     "artist": "Gary (iNaturalist)",
@@ -1456,15 +1367,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-ngu-vi-tu": {
   "img": [
    {
-    "file": "ngu-vi-tu-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-ngu-vi-tu-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-ngu-vi-tu-f12e0639.webp"
-   },
-   {
     "file": "ngu-vi-tu.jpg",
     "lic": "dùng kèm ghi nguồn",
     "artist": "VNRAS.COM",
@@ -1518,14 +1420,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  },
  "vn-cam-thao": {
   "img": [
-   {
-    "file": "Glycyrrhiza glabra (liquorice), photomontage, flowers, foliage and roots (SaatPilot).jpg",
-    "lic": "CC BY 4.0",
-    "artist": "Steffen Bauer (www.saatpilot.de)",
-    "page": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(liquorice),_photomontage,_flowers,_foliage_and_roots_(SaatPilot).jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-cam-thao-7825df33.webp"
-   },
    {
     "file": "Glycyrrhiza uralensis IMG 1086.jpg",
     "lic": "CC BY-SA 3.0",
@@ -1731,14 +1625,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:%E0%B4%AA%E0%B4%B2%E0%B5%8D%E0%B4%B2%E0%B5%81%E0%B4%B5%E0%B5%87%E0%B4%A6%E0%B4%A8%E0%B4%9A%E0%B5%86%E0%B4%9F%E0%B4%BF.jpg",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-cuc-ao-e21c64ac.webp"
-   },
-   {
-    "file": "Acmella paniculata (Asteraceae) (38701432821).jpg",
-    "lic": "CC BY 2.0",
-    "artist": "Rison Thumboor from Thrissur, India",
-    "page": "https://commons.wikimedia.org/wiki/File:Acmella_paniculata_(Asteraceae)_(38701432821).jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-cuc-ao-f49666bb.webp"
    },
    {
     "file": "মারহাটিটিগা।.jpg",

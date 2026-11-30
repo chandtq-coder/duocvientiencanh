@@ -94,7 +94,7 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-coc-man": {
-  "file": "cay-coc-man-2.jpg",
+  "file": "cay-coc-man-1.jpg",
   "lic": "dùng kèm ghi nguồn",
   "artist": "VNRAS.COM",
   "page": "https://vnras.com/cay-coc-man-co-the-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
@@ -126,12 +126,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-thi-la": {
-  "file": "thia-la-2.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/cay-thia-la-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "Krapai001.JPG",
+  "lic": "CC BY-SA 3.0",
+  "artist": "Original uploader was Hugo.arg at bat-smg.wikipedia",
+  "page": "https://commons.wikimedia.org/wiki/File:Krapai001.JPG",
+  "note": "tên loài chưa được xác nhận chắc chắn"
  },
  "vn-hung-que": {
   "file": "hung-que.jpg",
@@ -142,12 +141,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-nuc-nac": {
-  "file": "cay-nuc-nac-1.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/cay-nuc-nac-hoang-ba-nam-moc-ho-diep-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "iNaturalist 133902931 photo 227810851",
+  "lic": "CC BY-NC 4.0",
+  "artist": "Phan Vũ Phúc Lân (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/133902931",
+  "note": "Chụp tại Việt Nam"
  },
  "vn-cai-canh": {
   "file": "cay-cai-canh-1.jpg",

@@ -84,12 +84,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "note": "Chụp tại Việt Nam · Artemisia vulgaris · tên loài do người chụp đặt, chưa được cộng đồng xác nhận"
  },
  "vn-nghe-vang": {
-  "file": "nghe-1.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/nghe-khuong-hoang-uat-kim-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "Starr-140925-1977-Curcuma longa-flowering habit-Pali o Waipio Huelo-Maui (25128294462).jpg",
+  "lic": "CC BY 3.0 us",
+  "artist": "Forest and Kim Starr",
+  "page": "https://commons.wikimedia.org/wiki/File:Starr-140925-1977-Curcuma_longa-flowering_habit-Pali_o_Waipio_Huelo-Maui_(25128294462).jpg",
+  "note": ""
  },
  "vn-sa": {
   "file": "sa-2.jpg",
@@ -108,11 +107,10 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-trinh-nu-hoang-cung": {
-  "file": "trinh-nu-hoang-cung-2.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/cay-trinh-nu-hoang-cung-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Theo bài về GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "Crinum latifolium.jpg",
+  "lic": "CC BY-SA 2.5",
+  "artist": "Viren Vaz (self)",
+  "page": "https://commons.wikimedia.org/wiki/File:Crinum_latifolium.jpg",
+  "note": ""
  }
 });

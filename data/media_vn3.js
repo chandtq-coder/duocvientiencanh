@@ -282,14 +282,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Tinospora_sinensis_(7432373454).jpg",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-day-dau-xuong-46d5edc2.webp"
-   },
-   {
-    "file": "Tinospora sinensis-കാട്ടമൃത്.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "FarEnd2018",
-    "page": "https://commons.wikimedia.org/wiki/File:Tinospora_sinensis-%E0%B4%95%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B4%AE%E0%B5%83%E0%B4%A4%E0%B5%8D.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-day-dau-xuong-ed157039.webp"
    }
   ],
   "vid": []
@@ -626,22 +618,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Lycium_chinense_kz03.jpg",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-cau-ky-tu-a098a8d1.webp"
-   },
-   {
-    "file": "Lycium-barbarum-fruits.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Sten Porse",
-    "page": "https://commons.wikimedia.org/wiki/File:Lycium-barbarum-fruits.JPG",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-cau-ky-tu-80c1fa8f.webp"
-   },
-   {
-    "file": "LyciumBarbarum-plant-hr.jpg",
-    "lic": "CC BY-SA 3.0",
-    "artist": "",
-    "page": "https://commons.wikimedia.org/wiki/File:LyciumBarbarum-plant-hr.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-cau-ky-tu-e97ecd9c.webp"
    }
   ],
   "vid": [
@@ -723,22 +699,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/312798301",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-hoa-nhai-9e4accdb.webp"
-   },
-   {
-    "file": "iNaturalist 358837794 photo 654658766",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Thành SUS (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/358837794",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-hoa-nhai-8da1de4d.webp"
-   },
-   {
-    "file": "iNaturalist 144967325 photo 248930551",
-    "lic": "CC BY-NC 4.0",
-    "artist": "ad-g-jolieton (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/144967325",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-hoa-nhai-6cde0f3b.webp"
    }
   ],
   "vid": []
@@ -769,14 +729,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/233659402",
     "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-dai-bi-d6b9ec73.webp"
-   },
-   {
-    "file": "iNaturalist 328145724 photo 594565712",
-    "lic": "CC BY-NC 4.0",
-    "artist": "drphuongthaoduoc (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/328145724",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-dai-bi-9f949845.webp"
    },
    {
     "file": "iNaturalist 258539167 photo 463889368",
@@ -940,14 +892,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-sung-2c0529ef.webp"
    },
    {
-    "file": "Ficus - racemosa.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Lưu Ly",
-    "page": "https://commons.wikimedia.org/wiki/File:Ficus_-_racemosa.JPG",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-sung-9816fc49.webp"
-   },
-   {
     "file": "iNaturalist 194196874 photo 341291023",
     "lic": "CC BY-NC 4.0",
     "artist": "tanyahh1 (iNaturalist)",
@@ -1058,15 +1002,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  },
  "vn-tao-ta": {
   "img": [
-   {
-    "file": "cay-tao-ta-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-tao-ta-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-tao-ta-d79c7287.webp"
-   },
    {
     "file": "iNaturalist 340517614 photo 619685744",
     "lic": "CC BY 4.0",
@@ -1374,14 +1309,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_2.jpg",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-vung-c3f66ae3.webp"
-   },
-   {
-    "file": "Sesamum indicum 1369.jpg",
-    "lic": "CC BY-SA 4.0",
-    "artist": "Vengolis",
-    "page": "https://commons.wikimedia.org/wiki/File:Sesamum_indicum_1369.jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-vung-25912311.webp"
    },
    {
     "file": "Sesamum indicum L. (48846595168).jpg",

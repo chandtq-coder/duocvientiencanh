@@ -100,12 +100,11 @@ window.CREDITS=Object.assign(window.CREDITS||{},{
   "src": "vnras"
  },
  "vn-tao-ta": {
-  "file": "cay-tao-ta-2.jpg",
-  "lic": "dùng kèm ghi nguồn",
-  "artist": "VNRAS.COM",
-  "page": "https://vnras.com/cay-tao-ta-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-  "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-  "src": "vnras"
+  "file": "iNaturalist 340517614 photo 619685744",
+  "lic": "CC BY 4.0",
+  "artist": "sucker69420 (iNaturalist)",
+  "page": "https://www.inaturalist.org/observations/340517614",
+  "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn"
  },
  "vn-man-tuoi": {
   "file": "Cây Mần tưới (Eupatorium fortunei) 1.JPG",

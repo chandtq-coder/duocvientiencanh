@@ -789,23 +789,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-sam-cau-58fed442.webp"
    },
    {
-    "file": "cam-cau-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-sam-cau-cay-ngai-cau-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-sam-cau-504e9b36.webp"
-   },
-   {
-    "file": "iNaturalist 340470863 photo 619575261",
-    "lic": "CC BY-NC 4.0",
-    "artist": "mtamtoo (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/340470863",
-    "note": "Chụp tại Việt Nam · tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-sam-cau-8ce26a91.webp"
-   },
-   {
     "file": "仙茅 Curculigo orchioides -香港動植物公園 Hong Kong Botanical Garden- (9213305415).jpg",
     "lic": "CC BY-SA 2.0",
     "artist": "阿橋 HQ",
@@ -924,28 +907,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "f": "img/g/vn-mia-do-b283a5e4.webp"
    },
    {
-    "file": "iNaturalist 251161743 photo 449349991",
-    "lic": "CC BY-NC 4.0",
-    "artist": "red104 (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/251161743",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mia-do-d53d5fc0.webp"
-   },
-   {
     "file": "iNaturalist 410240791 photo 754455777",
     "lic": "CC BY-NC 4.0",
     "artist": "Василий Егоров (iNaturalist)",
     "page": "https://www.inaturalist.org/observations/410240791",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-mia-do-060b13d6.webp"
-   },
-   {
-    "file": "Cheilocostus speciosus (3).JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Prenn",
-    "page": "https://commons.wikimedia.org/wiki/File:Cheilocostus_speciosus_(3).JPG",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-mia-do-24093f64.webp"
    }
   ],
   "vid": [
@@ -1037,15 +1004,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-coc-man": {
   "img": [
    {
-    "file": "cay-coc-man-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-coc-man-co-the-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-coc-man-83cd0832.webp"
-   },
-   {
     "file": "cay-coc-man-1.jpg",
     "lic": "dùng kèm ghi nguồn",
     "artist": "VNRAS.COM",
@@ -1069,22 +1027,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:Centipeda_minima_4.JPG",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-coc-man-5c370258.webp"
-   },
-   {
-    "file": "Centipeda minima branch1 (8417556341).jpg",
-    "lic": "CC BY 2.0",
-    "artist": "Harry Rose from South West Rocks, Australia",
-    "page": "https://commons.wikimedia.org/wiki/File:Centipeda_minima_branch1_(8417556341).jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-coc-man-33aeda19.webp"
-   },
-   {
-    "file": "Centipeda minima flower2 (8418659108).jpg",
-    "lic": "CC BY 2.0",
-    "artist": "Harry Rose from South West Rocks, Australia",
-    "page": "https://commons.wikimedia.org/wiki/File:Centipeda_minima_flower2_(8418659108).jpg",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-coc-man-7ee06707.webp"
    }
   ],
   "vid": []
@@ -1107,14 +1049,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/207540656",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-phen-den-a9e27d47.webp"
-   },
-   {
-    "file": "iNaturalist 159123797 photo 274916268",
-    "lic": "CC BY 4.0",
-    "artist": "insect ID (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/159123797",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-phen-den-8b506b21.webp"
    },
    {
     "file": "iNaturalist 198699717 photo 350272505",
@@ -1340,13 +1274,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-thi-la": {
   "img": [
    {
-    "file": "thia-la-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-thia-la-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-thi-la-97eee514.webp"
+    "file": "Krapai001.JPG",
+    "lic": "CC BY-SA 3.0",
+    "artist": "Original uploader was Hugo.arg at bat-smg.wikipedia",
+    "page": "https://commons.wikimedia.org/wiki/File:Krapai001.JPG",
+    "note": "tên loài chưa được xác nhận chắc chắn",
+    "f": "img/g/vn-thi-la-4fff83f3.webp"
    },
    {
     "file": "Cây thì là -Anethum graveolens.JPG",
@@ -1355,14 +1288,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://commons.wikimedia.org/wiki/File:C%C3%A2y_th%C3%AC_l%C3%A0_-Anethum_graveolens.JPG",
     "note": "tên loài chưa được xác nhận chắc chắn",
     "f": "img/g/vn-thi-la-a4267e74.webp"
-   },
-   {
-    "file": "Krapai001.JPG",
-    "lic": "CC BY-SA 3.0",
-    "artist": "Original uploader was Hugo.arg at bat-smg.wikipedia",
-    "page": "https://commons.wikimedia.org/wiki/File:Krapai001.JPG",
-    "note": "tên loài chưa được xác nhận chắc chắn",
-    "f": "img/g/vn-thi-la-4fff83f3.webp"
    },
    {
     "file": "Starr 070906-8839 Anethum graveolens.jpg",
@@ -1513,13 +1438,12 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
  "vn-nuc-nac": {
   "img": [
    {
-    "file": "cay-nuc-nac-1.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-nuc-nac-hoang-ba-nam-moc-ho-diep-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-nuc-nac-0dce3375.webp"
+    "file": "iNaturalist 133902931 photo 227810851",
+    "lic": "CC BY-NC 4.0",
+    "artist": "Phan Vũ Phúc Lân (iNaturalist)",
+    "page": "https://www.inaturalist.org/observations/133902931",
+    "note": "Chụp tại Việt Nam",
+    "f": "img/g/vn-nuc-nac-296578c6.webp"
    },
    {
     "file": "iNaturalist 289187989 photo 520119765",
@@ -1528,14 +1452,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "page": "https://www.inaturalist.org/observations/289187989",
     "note": "Chụp tại Việt Nam",
     "f": "img/g/vn-nuc-nac-2788d545.webp"
-   },
-   {
-    "file": "iNaturalist 133902931 photo 227810851",
-    "lic": "CC BY-NC 4.0",
-    "artist": "Phan Vũ Phúc Lân (iNaturalist)",
-    "page": "https://www.inaturalist.org/observations/133902931",
-    "note": "Chụp tại Việt Nam",
-    "f": "img/g/vn-nuc-nac-296578c6.webp"
    },
    {
     "file": "iNaturalist 36430534 photo 57587218",
@@ -1625,15 +1541,6 @@ window.MEDIA=Object.assign(window.MEDIA||{},{
     "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
     "src": "vnras",
     "f": "img/g/vn-cai-canh-9c4736a7.webp"
-   },
-   {
-    "file": "cay-cai-canh-2.jpg",
-    "lic": "dùng kèm ghi nguồn",
-    "artist": "VNRAS.COM",
-    "page": "https://vnras.com/cay-cai-canh-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/",
-    "note": "Từ bài theo GS.TS Đỗ Tất Lợi trên VNRAS.COM",
-    "src": "vnras",
-    "f": "img/g/vn-cai-canh-729eff37.webp"
    },
    {
     "file": "Cải bẹ xanh.jpg",
