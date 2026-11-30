@@ -14,7 +14,7 @@ var SECS = {
       about:"Cây thuốc quen thuộc trong dân gian và y học cổ truyền Việt Nam."},
   kh:{path:"campuchia",name:"Thảo Dược Campuchia",zh:"柬藥",ic:"🛕",list:KH,
       ph:"Tìm: thốt nốt, ត្នោត, mrum, Moringa…",hint:"Gõ tên Việt (có hoặc không dấu), tên Khmer, phiên âm, tên khoa học hoặc công dụng.",
-      about:"Cây thuốc dùng ở Campuchia, kèm tên Khmer. Vườn mẫu, đang mở rộng."}
+      about:"Cây thuốc, cây gia vị dùng ở Campuchia, kèm tên Khmer. Vườn đang mở rộng."}
 };
 var cur="cn";
 var app = document.getElementById("app");
@@ -340,7 +340,7 @@ function renderAbout(){
   document.title="Giới thiệu · Trung Thảo Dược";
   var rows=H.filter(function(h){return CR[h.id];}).map(function(h){var c=CR[h.id];return '<li>'+esc(h.vi)+' — '+esc(c.artist||"")+', '+esc(c.lic)+' (<a href="'+esc(c.page)+'" target="_blank" rel="noopener">Commons</a>)</li>';}).join("");
   app.innerHTML='<div class="prose"><h1>Giới thiệu</h1>'+
-  '<p><b>Dược Viên</b> gồm ba mục: <b>Thảo Dược Trung Hoa</b>, <b>Thảo Dược Việt Nam</b> ('+VN.length+' cây thuốc, nội dung tham khảo chưa đối chiếu Dược điển Việt Nam) và <b>Thảo Dược Campuchia</b> ('+KH.length+' cây mẫu, nội dung tham khảo).</p>'+
+  '<p><b>Dược Viên</b> gồm ba mục: <b>Thảo Dược Trung Hoa</b>, <b>Thảo Dược Việt Nam</b> ('+VN.length+' cây thuốc, nội dung tham khảo chưa đối chiếu Dược điển Việt Nam) và <b>Thảo Dược Campuchia</b> ('+KH.length+' cây, nội dung tham khảo).</p>'+
   '<p><b>Thảo Dược Trung Hoa</b> là từ điển tra cứu '+CN.length+' vị dược liệu Trung Hoa (中草藥), mỗi vị có đủ bốn kiểu chữ: <b>phồn thể</b>, <b>giản thể</b>, <b>pinyin</b> và <b>chữ Việt (Hán Việt)</b>. Ứng dụng chạy offline sau lần mở đầu tiên và có thể cài như app (PWA).</p>'+
   '<h2>Nguồn tham khảo</h2><ul>'+
   '<li>《神農本草經》(Thần Nông Bản Thảo Kinh, khoảng thế kỷ 1–2) — chia thuốc làm Thượng, Trung, Hạ phẩm; các câu trích trong ứng dụng.</li>'+
